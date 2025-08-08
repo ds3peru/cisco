@@ -36,3 +36,48 @@ document.getElementById("modal-image").addEventListener("wheel", function (e) {
   const newScale = Math.max(0.5, Math.min(3, scale + delta));
   this.style.transform = `scale(${newScale})`;
 });
+
+/************************************/
+// Manejo de imágenes
+function toExchangeImage(element) {
+  document.getElementById("img_main").src = element.src;
+}
+
+function viewImage(src) {
+  document.getElementById("modal-image").src = src;
+  document.getElementById("image-modal").classList.remove("hidden");
+}
+
+function closeModal() {
+  document.getElementById("image-modal").classList.add("hidden");
+}
+
+// Cambio de pestañas
+document.addEventListener("DOMContentLoaded", function () {
+  const productTab = document.getElementById("product-tab");
+  const imagesTab = document.getElementById("images-tab");
+  const informationSection = document.getElementById("information-section");
+  const imagesSection = document.getElementById("images-section");
+
+  if (productTab && imagesTab && informationSection && imagesSection) {
+    productTab.addEventListener("click", function () {
+      informationSection.classList.remove("hidden");
+      imagesSection.classList.add("hidden");
+      productTab.classList.add("bg-blue-600", "text-white");
+      productTab.classList.remove("bg-gray-100", "text-gray-700");
+      imagesTab.classList.add("bg-gray-100", "text-gray-700");
+      imagesTab.classList.remove("bg-blue-600", "text-white");
+    });
+
+    imagesTab.addEventListener("click", function () {
+      informationSection.classList.add("hidden");
+      imagesSection.classList.remove("hidden");
+      productTab.classList.remove("bg-blue-600", "text-white");
+      productTab.classList.add("bg-gray-100", "text-gray-700");
+      imagesTab.classList.remove("bg-gray-100", "text-gray-700");
+      imagesTab.classList.add("bg-blue-600", "text-white");
+    });
+  }
+});
+
+/********************************* */
