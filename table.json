@@ -1,0 +1,473 @@
+{
+  "categories": [
+    {
+      "name": "Cable de red UTP Cat 5e",
+      "products": [
+        {
+          "image": "images/219590-4-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219590-4.html",
+          "model": "219590-4",
+          "detail": "Cable UTP AMP Categoria 5E"
+        },
+        {
+          "image": "images/1499418-2-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1499418-2.html",
+          "model": "1499418-2",
+          "detail": "Cable UTP AMP 25 paresCategoria 5E"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/57538-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/57538-2.html",
+          "model": "57538-2",
+          "detail": "Cable UTP Solido Cat 5e de 24 AWG chaqueta LSZH marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/57826-6_front.png",
+          "url": "https://www.ds3comunicaciones.com/AMP/57826-6.html",
+          "model": "57826-6",
+          "detail": "Cable UTP Cat 5e de 24 AWG marca AMP - MODELO: 57826-6"
+        }
+      ]
+    },
+    {
+      "name": "Cables de Red UTP Cat 6 AMP",
+      "products": [
+        {
+          "image": "images/6-1427200-4-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6-1427200-4.html",
+          "model": "6-1427200-4",
+          "detail": "Cable UTP AMP Categoria 6 Chaqueta CMR"
+        },
+        {
+          "image": "images/1859218-2.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1859345-2.html",
+          "model": "1859345-2",
+          "detail": "Cable UTP AMP Categoria 6 Chaqueta LSZH"
+        },
+        {
+          "image": "images/1427254-4-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1427254-4.html",
+          "model": "1427254-4",
+          "detail": "Cable UTP AMP Categoria 6 Chaqueta CM"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219585-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219585-2.html",
+          "model": "219585-2",
+          "detail": "Cable UTP Cat 6 de 23 AWG, CHAQUETA LSZH marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Cables de Red UTP Cat 6A AMP",
+      "products": [
+        {
+          "image": "images/1859218-2.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1859218-2.html",
+          "model": "1859218-2",
+          "detail": "Cable UTP AMP Categoria 6A Apantallado Chaqueta LSZH"
+        },
+        {
+          "image": "images/Caja.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1859381-2.html",
+          "model": "1859381-2",
+          "detail": "Cable UTP AMP Categoria 6A Chaqueta LSZH IEC-60332-3"
+        }
+      ]
+    },
+    {
+      "name": "Cables de Red UTP Cat 7 AMP",
+      "products": [
+        {
+          "image": "images/Caja.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/9-1499102-1.html",
+          "model": "9-1499102-1",
+          "detail": "Cable UTP AMP Categoria 7A Chaqueta LSZH"
+        },
+        {
+          "image": "images/1711163-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711163-1.html",
+          "model": "1711163-1",
+          "detail": "Cable Cat 7 F/FTP apantallado de 23 AWG marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Conectores RJ45 AMP Plug",
+      "products": [
+        {
+          "image": "images/5-569278-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/5-569278.html",
+          "model": "5-569278",
+          "detail": "Conector RJ45 AMP Plug Categoria 5E"
+        },
+        {
+          "image": "images/5-569278-1.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/5-558530-3.html",
+          "model": "5-558530-3",
+          "detail": "Conector RJ45 AMP Plug Categoria 5E Multifilar"
+        },
+        {
+          "image": "images/5-1375204-2-2.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/5-1375204-2.html",
+          "model": "5-1375204-2",
+          "detail": "Conector RJ45 AMP Plug Categoria 6 Sólido"
+        }
+      ]
+    },
+    {
+      "name": "Jacks AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375191-x_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375191-x.html",
+          "model": "1375191-x",
+          "detail": "Jack de poncheo RJ-45 Cat. 5E tipo SL marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375055-x_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375055-x.html",
+          "model": "1375055-x",
+          "detail": "Jack RJ-45 Cat. 6 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1711342-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711342-2.html",
+          "model": "1711342-2",
+          "detail": "Jack RJ-45 Cat. 6A apantallado  marca  AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1711343-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711343-2.html",
+          "model": "1711343-2",
+          "detail": "Jack RJ-45 Cat 6A apantallado  (blindado) SL Categoría 6A Salida de cable lateral - sin obturador, marca  AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  UTP Cat 5e AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/18592xx-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/18592xx-3.html",
+          "model": "18592xx-3",
+          "detail": "Patch Cord Cat 5e de 0.90 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/18592xx-4_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/18592xx-4.html",
+          "model": "18592xx-4",
+          "detail": "Patch Cord Cat 5e de 1.20 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/18592xx-6_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/18592xx-6.html",
+          "model": "18592xx-6",
+          "detail": "Patch Cord Cat 5e de 1.80 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/18592xx-7_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/18592xx-7.html",
+          "model": "18592xx-7",
+          "detail": "Patch Cord Cat 5e de 2.10 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1-18592xx-0_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1-18592xx-0.html",
+          "model": "1-18592xx-0",
+          "detail": "Patch Cord Cat 5e de 3.00 metros, marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  UTP Cat 6 AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219886-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219886-3.html",
+          "model": "219886-3",
+          "detail": "Patch Cord Cat 6 de 0.90 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219886-6_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219886-4.html",
+          "model": "219886-4",
+          "detail": "Patch Cord Cat 6 de 1.20 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219886-6_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219886-6.html",
+          "model": "219886-6",
+          "detail": "Patch Cord Cat 6 de 1.80 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219886-6_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/219886-7.html",
+          "model": "219886-7",
+          "detail": "Patch Cord Cat 6 de 2.10 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/219886-6_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1-219886-0.html",
+          "model": "1-219886-0",
+          "detail": "Patch Cord Cat 6 de 3.00 metros, marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  UTP Cat 6 LSZH AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1711096-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711096-1.html",
+          "model": "1711096-1",
+          "detail": "Patch Cord Cat 6 LSZH de 1.00 metro, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1711094-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711094-2.html",
+          "model": "1711094-2",
+          "detail": "Patch Cord Cat 6 LSZH de 2.00 metros, marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1711816-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1711816-3.html",
+          "model": "1711816-3",
+          "detail": "Patch Cord Cat 6A de 3.00 metros, marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  de Fibra Optica Multimodo SC-SC AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/5504969-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/5504969-2.html",
+          "model": "5504969-2",
+          "detail": "Patch Cord AMP Fibra óptica SC-SC duplex Multimodo 2 metros Cerámica SO/125  marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/5504969-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/5504969-3.html",
+          "model": "5504969-3",
+          "detail": "Patch Cord AMP Fibra óptica SC-SC duplex Multimodo 3 metros Cerámica 50/125 ummarca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6588644-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6588644-2.html",
+          "model": "6588644-2",
+          "detail": "Patch Cord de Fibra óptica SC-SC dúplex Multimodo de 2 metros - 50/125 XG marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6588644-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6588644-3.html",
+          "model": "6588644-3",
+          "detail": "Patch Cord de Fibra óptica SC-SC dúplex Multimodo de 3 metros - 50/125 XG marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  de Fibra Optica Multimodo SC-LC AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6374613-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6374613-2.html",
+          "model": "6374613-2",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Multimodo de 2 metros - 50/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6374613-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6374613-3.html",
+          "model": "6374613-3",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Multimodo de 3 metros - 50/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6754384-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6754384-2.html",
+          "model": "6754384-2",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Multimodo de 2 metros - 50/125 LO XG marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6754384-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6754384-3.html",
+          "model": "6754384-3",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Multimodo de 3 metros - 50/125 LO XG marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  de Fibra Optica Multimodo LC-LC AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6374658-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6374658-2.html",
+          "model": "6374658-2",
+          "detail": "Patch Cord de Fibra óptica LC-LC dúplex Multimodo de 2 metros - 50/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6374658-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6374658-3.html",
+          "model": "6374658-3",
+          "detail": "Patch Cord de Fibra óptica LC-LC dúplex Multimodo de 3 metros - 50/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6754399-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6754399-2.html",
+          "model": "6754399-2",
+          "detail": "Patch Cord de Fibra óptica LC-LC dúplex Multimodo de 2 metros - 50/125  LO XG marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6754399-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6754399-3.html",
+          "model": "6754399-3",
+          "detail": "Patch Cord de Fibra óptica LC-LC dúplex Multimodo de 3 metros - 50/125  LO XG marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Cord  de Fibra Optica Monomodo   AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6457072-2_front.png",
+          "url": "https://www.ds3comunicaciones.com/AMP/6457072-2.html",
+          "model": "6457072-2",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Monomodo de 2 metros - 9/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6457072-3_front.png",
+          "url": "https://www.ds3comunicaciones.com/AMP/6457072-3.html",
+          "model": "6457072-3",
+          "detail": "Patch Cord de Fibra óptica SC-LC dúplex Monomodo de 3 metros - 9/125 marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/6374657-3_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/6374657-3.html",
+          "model": "6374657-3",
+          "detail": "Patch Cord de Fibra óptica LC-LC dúplex Monomodo de 3 metros - 9/125 marca AMP"
+        }
+      ]
+    },
+    {
+      "name": "Patch Panel Cat 5e AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/406981-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/406981-1.html",
+          "model": "406981-1",
+          "detail": "Patch Panel 12 puertos Cat. 5E marca AMP - MODELO: 406981-1"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1479154-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1479154-2.html",
+          "model": "1479154-2",
+          "detail": "Patch Panel de 24 puertos Cat 5e marca AMP - MODELO: 1479154-2"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/406331-1_front.JPG",
+          "url": "https://www.ds3comunicaciones.com/AMP/406331-1.html",
+          "model": "406331-1",
+          "detail": "Patch Panel de 48 puertos Cat 5e marca AMP - MODELO: 406331-1"
+        }
+      ]
+    },
+    {
+      "name": "Patch Panel Cat 6 AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375014-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375014-2.html",
+          "model": "1375014-2",
+          "detail": "Patch Panel de 24 puertos Cat. 6. marca - MODELO: 1375014-2"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375015-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375015-2.html",
+          "model": "1375015-2",
+          "detail": "Patch Panel de 48 puertos Cat. 6. marca AMP - MODELO: 1375015-2"
+        }
+      ]
+    },
+    {
+      "name": "Patch Panel Cat 6A AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933319-2.jpeg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933319-2.html",
+          "model": "1933319-2",
+          "detail": "Patch Panel 24 puertos Cat 6A AMP 1933319-2"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933320-2.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933320-2.html",
+          "model": "1933320-2",
+          "detail": "Patch Panel 48 puertos Cat 6A AMP 1933320-2"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933321-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933321-2.html",
+          "model": "1933321-2",
+          "detail": "Patch Panel de 24 puertos angulado Cat. 6A, marca AMP - MODELO: 1933321-2"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933322-2_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933322-2.html",
+          "model": "1933322-2",
+          "detail": "Patch Panel de 48 puertos angulado Cat. 6A, marca AMP - MODELO: 1933322-2"
+        }
+      ]
+    },
+    {
+      "name": "Ordenadores AMP",
+      "products": [
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/13751581_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/13751581.html",
+          "model": "13751581",
+          "detail": "Ordenador de cable horizontal frontal/posterior de 2RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375159-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375159-1.html",
+          "model": "1375159-1",
+          "detail": "Ordenador de cable horizontal frontal/posterior de 1RU. marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/13751621_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/13751621.html",
+          "model": "13751621",
+          "detail": "Ordenador de cable horizontal frontal de 1RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/13751631_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/13751631.html",
+          "model": "13751631",
+          "detail": "Ordenador de cable horizontal frontal de 2RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/13751651_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/13751651.html",
+          "model": "13751651",
+          "detail": "Ordenador vertical frontal de 20 RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1375164-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1375164-1.html",
+          "model": "1375164-1",
+          "detail": "Ordenador vertical frontal posterior 20 RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933530-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933530-1.html",
+          "model": "1933530-1",
+          "detail": "Ordenador HD 1RU marca AMP"
+        },
+        {
+          "image": "https://www.ds3comunicaciones.com/AMP/images/1933532-1_front.jpg",
+          "url": "https://www.ds3comunicaciones.com/AMP/1933532-1.html",
+          "model": "1933532-1",
+          "detail": "Ordenador HD 2RU marca AMP"
+        }
+      ]
+    }
+  ]
+}
