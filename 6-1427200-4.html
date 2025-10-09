@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="./css/style.css" />
   <!-- navbar -->
   <script src="./js/nav.js"></script>
+  <!-- related products -->
+  <script src="./js/related-products.js"></script>
 
   <title>
     Cable UTP AMP Categoría 6 CMR 23AWG 6-1427200-4
@@ -41,7 +43,7 @@
         AMP
       </a>
       <span class="text-gray-400 flex-shrink-0" aria-hidden="true"><i class="fa-solid fa-angle-right text-[0.8em]"></i></span>
-      <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6"
+      <a href="6-1427200-4.html"
         class="flex-shrink-0 hover:underline hover:text-blue-600">
         Cable de red Cat 6
       </a>
@@ -201,7 +203,7 @@
                   <div class="mb-6">
                     <span class="text-2xl font-bold text-blue-600">U$ 187.00</span>
                     <a href="https://www.ds3comunicaciones.com/pedido.html"
-                      class="mt-3 inline-flex items-center gap-1 bg-blue-600 text-white font-medium rounded-md px-4 py-2 hover:bg-blue-700 transition"
+                      class="mt-3 inline-flex items-center gap-1 bg-orange-500 text-white font-medium rounded-md px-4 py-2 hover:bg-orange-600 transition shadow-md hover:shadow-lg"
                       target="_blank" rel="noopener">
                       <i class="fas fa-shopping-cart" aria-hidden="true"></i>
                       Comprar ahora
@@ -388,7 +390,7 @@
               </details>
             </div>
           </div>
-
+          <div class="mt-8"></div>
           <!-- Modal de imagen -->
           <div id="image-modal" class="fixed hidden inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
             <span class="absolute top-4 right-4 text-white text-3xl cursor-pointer" onclick="closeModal()" aria-label="Cerrar imagen">&times;</span>
@@ -550,149 +552,28 @@
       <!-- Encabezado -->
       <div class="text-center mb-8">
         <h2 class="text-2xl md:text-3xl font-bold text-white bg-[#049FD9] py-4 px-6 rounded-lg shadow-md inline-block">
-          También Disponible: Cisco Catalyst 9200 en stock
+          También Disponible: Productos AMP relacionados
         </h2>
       </div>
 
-     <!-- Grid de productos -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Producto 1 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-24T-4G-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24T-4G-E_front.jpg" alt="Switch Cisco C9200L-24T-4G-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-24T-4G-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-24T, capa L3 con 24 puertos Gigabit, 04 puertos para fibra SFP, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-24T-4G-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
+     <!-- Grid de productos (se carga dinámicamente) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="related-products-grid">
+        <!-- Productos q cargan dinámicamente desde table.json -->
+        <div class="col-span-full text-center py-8">
+          <div class="inline-flex items-center px-4 py-2 bg-blue-100 text-blue-800 rounded-lg">
+            <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            Cargando productos relacionados...
           </div>
-        </a>
-
-        <!-- Producto 2 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-24P-4G-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4G-E_front.jpg" alt="Switch Cisco WS-C9200L-24P-4G-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-24P-4G-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-24P, capa L3 con 24 puertos PoE+
-    (370W) Gigabit, 04 puertos para fibra SFP, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-24P-4G-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
-          </div>
-        </a>
-        <!-- Producto 3 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-24T-4X-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24T-4X-E_front.jpg" alt="Switch Cisco C9200L-24T-4X-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-24T-4X-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-24T, capa L3 con 24 puertos Gigabit, 04 puertos 10G para fibra SFP+, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-24T-4X-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Producto 4 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-24P-4X-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-24P-4X-E_front.jpg" alt="Switch Cisco WS-C9200L-24P-4X-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-24P-4X-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-24P, capa L3 con 24 puertos PoE+
-    (370W) Gigabit, 04 puertos 10G para fibra SFP+, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-24P-4X-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Producto 5 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-48T-4G-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-48T-4G-E_front.jpg" alt="Switch Cisco C9200L-48T-4G-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-48T-4G-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-48T, capa L3 con 48 puertos Gigabit, 04 puertos para fibra SFP, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-48T-4G-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Producto 6 -->
-        <a href="https://web.netperu100.com/cisco/catalyst/C9200L-48P-4G-E.html" class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border border-gray-200 hover:border-blue-500">
-          <div class="p-5 flex flex-col h-full">
-            <div class="flex-grow flex items-center justify-center mb-4 h-40">
-              <img src="https://web.netperu100.com/cisco/catalyst/images/C9200L-48P-4G-E_front.jpg" alt="Switch Cisco WS-C9200L-48P-4G-E" class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105">
-            </div>
-            <div class="border-t pt-4">
-              <div class="flex justify-between flex-col items-center mb-2">
-                <h3 class="text-lg font-bold text-gray-800">
-                  C9200L-48P-4G-E
-                </h3>
-              </div>
-              <p class="text-sm text-gray-600 mt-2 group-hover:text-gray-800 transition-colors line-clamp-2">
-                 Switch Cisco Catalyst 9200L Essentials C9200L-48P, capa L3 con 48 puertos PoE+
-    (740W) Gigabit, 04 puertos para fibra SFP, Stacking hasta 08 equipos, Rackeable, CISCO C9200L-48P-4G-E
-              </p>
-              <div class="text-center mt-6 text-blue-600 font-semibold">
-                Ver Producto
-              </div>
-            </div>
-          </div>
-        </a>
-
+        </div>
       </div>
     </div>
   </main>
+
+  <!-- Espacio adicional antes del footer -->
+  <div class="mt-16"></div>
 
   <!-- FOOTER -->
   <footer class="bg-gray-100 py-8 px-4 sm:px-6 lg:px-8 w-full">
