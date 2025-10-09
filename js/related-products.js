@@ -1,12 +1,12 @@
-// Cargar productos relacionados dinámicamente desde table.json
+// load desde database.json
 document.addEventListener('DOMContentLoaded', function () {
   loadRelatedProducts();
 });
 
 async function loadRelatedProducts() {
   try {
-    // Cargar el archivo JSON
-    const response = await fetch('../table.json');
+    // imprtacion
+    const response = await fetch('./js/database/database.json');
     if (!response.ok) {
       throw new Error('No se pudo cargar el archivo de productos');
     }
@@ -191,7 +191,7 @@ function createCategoryModal() {
 
 async function loadCategoriesForModal(modal) {
   try {
-    const response = await fetch('../table.json');
+    const response = await fetch('./js/database/database.json');
     if (!response.ok) return;
     
     const data = await response.json();
@@ -230,7 +230,7 @@ function closeCategoryModal() {
 
 async function loadProductsByCategory(categoryName) {
   try {
-    const response = await fetch('../table.json');
+    const response = await fetch('./js/database/database.json');
     if (!response.ok) return;
     
     const data = await response.json();
