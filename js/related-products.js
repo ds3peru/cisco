@@ -1,12 +1,26 @@
-// load desde database.json
+// load desde database.json o ubiquiti.json según la página
 document.addEventListener('DOMContentLoaded', function () {
   loadRelatedProducts();
 });
 
 async function loadRelatedProducts() {
   try {
-    // imprtacion
-    const response = await fetch('./js/database/database.json');
+    const currentPage = window.location.pathname;
+    let dataSource, currentProductId, productFilter;
+    
+    if (currentPage.includes('U6-LITE.html')) {
+      // para páginas de Ubiquiti
+      dataSource = './js/database/ubiquiti/ubiquiti.json';
+      currentProductId = 'U6-LITE';
+      productFilter = 'ubiquiti';
+    } else {
+      // Para páginas de AMP (por defecto)
+      dataSource = './js/database/database.json';
+      currentProductId = '6-1427200-4';
+      productFilter = 'amp';
+    }
+    
+    const response = await fetch(dataSource);
     if (!response.ok) {
       throw new Error('No se pudo cargar el archivo de productos');
     }
@@ -14,7 +28,7 @@ async function loadRelatedProducts() {
     const data = await response.json();
     
     // Obtener productos relacionados (excluyendo el producto actual)
-    const relatedProducts = getRelatedProducts(data, '6-1427200-4');
+    const relatedProducts = getRelatedProducts(data, currentProductId, productFilter);
     
     // Renderizar los productos en la página
     renderRelatedProducts(relatedProducts);
@@ -25,46 +39,84 @@ async function loadRelatedProducts() {
   }
 }
 
-function getRelatedProducts(data, currentProductId) {
+function getRelatedProducts(data, currentProductId, productFilter) {
   const allProducts = [];
   
-  // Recopilar todos los productos de todas las categorías
-  data.categories.forEach(category => {
-    category.products.forEach(product => {
+  if (productFilter === 'ubiquiti') {
+    // Manejar datos de Ubiquiti
+    data.ubiquiti.productos.forEach(product => {
       // Excluir el producto actual
-      if (product.model !== currentProductId) {
+      if (product.id !== currentProductId) {
         allProducts.push({
           ...product,
-          category: category.name
+          category: product.categoria_producto,
+          model: product.id,
+          detail: product.descripcion,
+          image: product.imagen_principal,
+          url: product.url
         });
       }
     });
-  });
-  
-  // Priorizar productos de la misma categoría (Cat 6) y relacionados
-  const cat6Products = allProducts.filter(product => 
-    product.category.includes('Cat 6') || 
-    product.category.includes('RJ45') || 
-    product.category.includes('Patch') ||
-    product.category.includes('Jack')
-  );
-  
-  // Si hay suficientes productos Cat 6, usar solo esos
-  if (cat6Products.length >= 6) {
-    return shuffleArray(cat6Products).slice(0, 6);
+    
+    // Priorizar productos de la misma categoría (U6)
+    const u6Products = allProducts.filter(product => 
+      product.category === 'U6'
+    );
+    
+    // Si hay suficientes productos U6, usar solo esos
+    if (u6Products.length >= 6) {
+      return shuffleArray(u6Products).slice(0, 6);
+    }
+    
+    // Si no hay suficientes, mezclar con otros productos Ubiquiti
+    const relatedProducts = allProducts.filter(product => 
+      product.category === 'UAP-AC' || 
+      product.category === 'UAP' ||
+      product.category === 'UAP-IW'
+    );
+    
+    const combinedProducts = [...u6Products, ...relatedProducts];
+    return shuffleArray(combinedProducts).slice(0, 6);
+    
+  } else {
+    // Manejar datos de AMP (lógica original)
+    data.categories.forEach(category => {
+      category.products.forEach(product => {
+        // Excluir el producto actual
+        if (product.model !== currentProductId) {
+          allProducts.push({
+            ...product,
+            category: category.name
+          });
+        }
+      });
+    });
+    
+    // Priorizar productos de la misma categoría (Cat 6) y relacionados
+    const cat6Products = allProducts.filter(product => 
+      product.category.includes('Cat 6') || 
+      product.category.includes('RJ45') || 
+      product.category.includes('Patch') ||
+      product.category.includes('Jack')
+    );
+    
+    // Si hay suficientes productos Cat 6, usar solo esos
+    if (cat6Products.length >= 6) {
+      return shuffleArray(cat6Products).slice(0, 6);
+    }
+    
+    // Si no hay suficientes, mezclar con otros productos relacionados
+    const relatedProducts = allProducts.filter(product => 
+      product.category.includes('AMP') && 
+      (product.category.includes('Cat 5e') || 
+       product.category.includes('Cat 6A') ||
+       product.category.includes('Conector') ||
+       product.category.includes('Patch Panel'))
+    );
+    
+    const combinedProducts = [...cat6Products, ...relatedProducts];
+    return shuffleArray(combinedProducts).slice(0, 6);
   }
-  
-  // Si no hay suficientes, mezclar con otros productos relacionados
-  const relatedProducts = allProducts.filter(product => 
-    product.category.includes('AMP') && 
-    (product.category.includes('Cat 5e') || 
-     product.category.includes('Cat 6A') ||
-     product.category.includes('Conector') ||
-     product.category.includes('Patch Panel'))
-  );
-  
-  const combinedProducts = [...cat6Products, ...relatedProducts];
-  return shuffleArray(combinedProducts).slice(0, 6);
 }
 
 function shuffleArray(array) {
@@ -104,11 +156,23 @@ function createProductCard(product) {
   let imageUrl = product.image;
   if (!imageUrl.startsWith('http') && !imageUrl.startsWith('https://')) {
     if (imageUrl.startsWith('images/')) {
-      imageUrl = `https://www.ds3comunicaciones.com/AMP/${imageUrl}`;
+      // Para productos Ubiquiti
+      if (product.url && product.url.includes('ubiquiti')) {
+        imageUrl = `https://web.netperu100.com/ubiquiti/${imageUrl}`;
+      } else {
+        // Para productos AMP
+        imageUrl = `https://www.ds3comunicaciones.com/AMP/${imageUrl}`;
+      }
     } else if (imageUrl.startsWith('https://www.ds3comunicaciones.com/AMP/images/')) {
       imageUrl = imageUrl;
     } else {
-      imageUrl = `https://www.ds3comunicaciones.com/AMP/images/${imageUrl}`;
+      // Para productos Ubiquiti
+      if (product.url && product.url.includes('ubiquiti')) {
+        imageUrl = `https://web.netperu100.com/ubiquiti/images/${imageUrl}`;
+      } else {
+        // Para productos AMP
+        imageUrl = `https://www.ds3comunicaciones.com/AMP/images/${imageUrl}`;
+      }
     }
   }
   

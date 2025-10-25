@@ -1,0 +1,472 @@
+{
+  "ubiquiti": {
+    "categoria": "Access Points Ubiquiti",
+    "marca": "Ubiquiti",
+    "productos": [
+      {
+        "id": "U6-LITE",
+        "nombre": "Access Point AC U6-LITE de doble banda",
+        "descripcion": "2,4 GHz (4x4 MIMO) con tasa de rendimiento de 300 Mbps/ 5 GHz (4x4 MU-MIMO y OFDMA) con tasa de rendimiento de 1,2 Gbps, Wi-Fi 6 de alta eficiencia 2x2 (802.11ax), 01 puerto Ethernet 10/100/1000Mbps, soporta PoE 802.3 af, no incluye Inyector PoE",
+        "modelo": "U6-LITE",
+        "precio": 165,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-LITE.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-lite-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-lite_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-lite_front_large.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-LR",
+        "nombre": "Access Point AC U6-LR de doble banda",
+        "descripcion": "2,4 GHz (4x4 MIMO) con tasa de rendimiento de 600 Mbps/ 5 GHz (4x4 MU-MIMO y OFDMA) con tasa de rendimiento de 2,4 Gbps, WiFi 6 4x4 de alta eficiencia (802.11ax), 01 puerto Ethernet 10/100/1000Mbps, soporta PoE 802.3 af, no incluye Inyector PoE",
+        "modelo": "U6-LR",
+        "precio": 299,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-LR.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-lr-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-lr_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-lr_front_large.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-PRO",
+        "nombre": "Access Point AC U6-PRO de doble banda",
+        "descripcion": "soporta Wi-fi 6, MU-MIMO y OFDMA, banda 2.4 GHz 2x2 MIMO Wi-Fi de alta eficiencia versión 6, banda de 5Ghz MU-MIMO y OFDMA hasta 4.8 Gbps,2.4Ghz de 22 dBm MIMO 2X2 , 5Ghz 26 dBm MIMO 4X4, Antena 2.4Ghz 4 dBi,Antena 5Ghz 6 dBi, más de 300 clientes conectados, 01 puerto 10/100/1000 Mbps, soporta PoE 802.3 af, no incluye Inyector PoE (compatible U-POE-AF o U-POE-AT)",
+        "modelo": "U6-PRO",
+        "precio": 259,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-PRO.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-pro-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-pro_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-pro_front_large.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-Extender-US",
+        "nombre": "Access Point U6 Extender WiFi 6",
+        "descripcion": "de doble banda 2,4 GHz (2x2 MU-MIMO y OFDMA) con una tasa de rendimiento de hasta 573 Mbps, 5 GHz (4x4 MU-MIMO y OFDMA) con una tasa de rendimiento de hasta 4,8 Gbps",
+        "modelo": "U6-Extender-US",
+        "precio": 289,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-Extender-US.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-extender-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-extender_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-extender-box.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-MESH",
+        "nombre": "Access Point AC U6-MESH de doble banda",
+        "descripcion": "soporta Wi-fi 6, MU-MIMO y OFDMA, 4x4 MIMO Wi-Fi de alta eficiencia versión 6, banda de 5Ghz MU-MIMO y OFDMA hasta 4.8 Gbps, 2.4Ghz de 22 dBm MIMO 2X2 , 5Ghz 26 dBm MIMO 4X4, Antena 2.4Ghz 3 dBi, Antena 5Ghz 5 dBi, más de 300 clientes conectados, 01 puerto 10/100/1000 Mbps, soporta PoE 802.3 af, no incluye Inyector PoE (compatible U-POE-AF o U-POE-AT)",
+        "modelo": "U6-MESH",
+        "precio": 299,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-MESH.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-mesh-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-mesh_front_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-mesh_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-mesh-back.png"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-ENTERPRISE",
+        "nombre": "Access Point U6-ENTERPRISE",
+        "descripcion": "WiFi 6E (bandas de 2,4/5/6 GHz), 802.11a/b/g, tasa de rendimiento agregado de 10,2 Gbps, 01 puerto RJ-45 de 2,5 GbE (entrada PoE), alimentado con PoE+",
+        "modelo": "U6-ENTERPRISE",
+        "precio": 429,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-ENTERPRISE.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-enterprise-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-enterprise_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-enterprise_front_large.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "U6-IW",
+        "nombre": "Access Point U6 In-Wall",
+        "descripcion": "de doble banda, soporta Wi-fi 6, 01 puerto GbE RJ45 (entrada PoE), 04 puertos GbE RJ45, incluido uno compatible con salida PoE, tasa de rendimiento agregado de 5,3 Gbps, no incluye Inyector PoE (compatible U-POE-AF)",
+        "modelo": "U6-IW",
+        "precio": 309,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6-IW.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/u6-iw-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/u6-iw_front_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-iw_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/u6-iw_box.jpg"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
+        "id": "UAP-AC-LITE",
+        "nombre": "AccessPoint UAP-AC-Lite",
+        "descripcion": "de Doble banda 5GHz y 2.4 GHz, Estandar Wi-Fi 802.11a/b/g/n/ac, Hasta 867 Mbps en 5GHz (802.11ac), Hasta 300 Mbps en 2.4GHz y 5 GHz (802.11n), 01 Puerto Gigabit 10/100/100 Mbps, Dos antenas duales de 3 dBi, Alimentacion PoE pasivo 24V 0.5 A (incluido), Potencia de salida 100 mW",
+        "modelo": "UAP-AC-LITE",
+        "precio": 119,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-LITE.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-lite-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lite_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lite_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-LR",
+        "nombre": "AccessPoint UAP- AC-LR de 867 Mbps",
+        "descripcion": "de doble banda simultanea Tri - polaridad 2.4 GHz 3 dBi, 5 GHz: 6 dBi,Estándar de Wi-Fi 802.11a/b/g/n/ac, 01 puerto Gigabit 10/100/1000, MIMO3x3 de 2.4Ghz, 250 mW (24dBm/450Mbps), MIMO2x2 de 5Ghz, 158 mW (22dBm/867 Mbps), fuente de alimentacion de 24V, 0.5A Gigabit PoE Adapter",
+        "modelo": "UAP-AC-LR",
+        "precio": 159,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-LR.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-lr-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lr_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lr_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-PRO",
+        "nombre": "Access Point UAP-AC-PRO",
+        "descripcion": "para interior / exterior de Doble banda 5GHz y 2.4 GHz, 802.11a / b/g /n /ac, MIMO3x3 ( 2,4 GHz ) 22dBm 450 Mbps , MIMO3x3 ( 5 GHz) 22dBm / 1300Mbps, tres Antenas de doble banda de 2,4 GHz : 3 dBi , 5 GHz : 3 dBi / 02 puerto Ethernet 10/100/1000 Mbps, PoE Pasivo 48v o 802.3af compatibles, Incluye PoE 48V 0.5A Gige , software y kit para montaje",
+        "modelo": "UAP-AC-PRO",
+        "precio": 209,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-PRO.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-pro-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-pro_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-pro_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-HD",
+        "nombre": "Access Point UniFi HD",
+        "descripcion": "802.11ac Wave 2 MU-MIMO 4X4, dobe banda: 2.4 GHz, 3 dBi / 5 GHz, 4 dBi, Hasta 2,533 Mbps para alta densidad de usuarios, Potencia: 6-25dBm, Modo de operación: AP y Repetidor Uplink, hasta 500 usuarios Wi-Fi, 01 puerto PoE 10/1000, 01 puerto 10/1000, 01 botón de reset. 01 puerto USB 3C, No incluye alimentador PoE",
+        "modelo": "UAP-AC-HD",
+        "precio": 459,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-HD.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-hd-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-hd_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-hd_box.png"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-IW-HD",
+        "nombre": "Access Point UniFi Indoor",
+        "descripcion": "2x2 MIMO 300Mbps 2.4/WAVE 2 MIMO 4X4 5Ghz,802.11a/b/g/n/ac 1733 Mbps, potencia 23 dBm 2.4Ghz, con 02 antenas hasta 3.4dBi, potencia 26 dBm 5.8Ghz, (2) antena de hasta 6 dBi, 05 puertos 10/100/1000 Mbps, soporta PoE 48v 802.3af, para VoIP, no incluye PoE",
+        "modelo": "UAP-IW-HD",
+        "precio": 289,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-IW-HD.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-iw-hd-large.png",
+        "subimagenes": [
+          "https://cdn.ecomm.ui.com/products/7388f491-3118-4f8d-a350-de2e09b3367a/4b184f66-f197-4dc8-8bf9-018bd3f78285.png",
+          "https://images.svc.ui.com/?u=https%3A%2F%2Fcdn.ecomm.ui.com%2Fproducts%2F7388f491-3118-4f8d-a350-de2e09b3367a%2Fac9bd930-3b5e-492d-bf6e-7314f874c3da.png&q=75&w=2048"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-M",
+        "nombre": "AccessPoint UniFi Mesh",
+        "descripcion": "para exterior de Doble banda 5GHz y 2.4 GHz, 802.11a / b/g /n /ac, MIMO2x2 ( 2,4 GHz ) 22dBm 300 Mbps , MIMO2x2 (5 GHz) 22dBm / 867 Mbps, 02 Antenas de doble banda de 2,4 GHz : 3 dBi , 5 GHz : 4 dBi / 02 puerto Ethernet 10/100/1000 Mbps, PoE Pasivo 48v o 802.3af compatibles, Incluye alimentador PoE",
+        "modelo": "UAP-AC-M",
+        "precio": 149,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-M.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-m-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-m_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-m_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-M-PRO",
+        "nombre": "AccessPoint UniFi Mesh-PRO para exterior",
+        "descripcion": "de Doble banda 5GHz y 2.4 GHz, 802.11a / b/g /n /ac, MIMO3x3 ( 2,4 GHz) 22dBm 450 Mbps , MIMO3x3 ( 5 GHz) 22dBm / 1300Mbps, tres Antenas de doble banda de 2,4 GHz : 8 dBi , 5 GHz : 3 dBi / 02 puerto Ethernet 10/100/1000 Mbps, PoE Pasivo 48v o 802.3af compatibles, Incluye PoE 48V 0.5A Gige , software y kit para montaje",
+        "modelo": "UAP-AC-M-PRO",
+        "precio": 269,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-M-PRO.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-m-pro-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-m-pro_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-m-pro_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-EDU",
+        "nombre": "AccessPoint UAP-AC-EDU para interior",
+        "descripcion": "de Doble banda 5GHz y 2.4 GHz, 802.11a/b/g/n/ac, MIMO3x3 ( 2,4 GHz ) 22dBm 450 Mbps , MIMO3x3 ( 5 GHz) 22dBm / 1300Mbps, tres Antenas de doble banda de 2,4 GHz : 3 dBi , 5 GHz : 3 dBi / 01 puerto Ethernet 10/100/1000 Mbps, PoE Pasivo 48v o 802.3at PoE+ compatibles, Incluye PoE 48V 0.5A Gige , software y kit para montaje",
+        "modelo": "UAP-AC-EDU",
+        "precio": 555,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-EDU.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-edu-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-edu_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-edu_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-SHD",
+        "nombre": "Access Point UniFi HD",
+        "descripcion": "802.11ac Wave 2 MU-MIMO 4X4, dobe banda: 2.4 GHz, 8 dBi / 5 GHz, 8 dBi, Hasta 2,150 Mbps para alta densidad de usuarios con hardware de seguridad, Modo de operación: AP y Repetidor Uplink, hasta 500 usuarios Wi-Fi, 01 puerto PoE 10/1000, 01 puerto 10/1000, 01 botón de reset. 01 puerto USB 3C, No incluye alimentador PoE",
+        "modelo": "UAP-AC-SHD",
+        "precio": 610,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-SHD.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-shd-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-shd_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-shd_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-PRO-E",
+        "nombre": "Access Point UAP- AC-PRO-E",
+        "descripcion": "de 1300 Mbps de doble banda alimentacion cc, Wi-Fi Sin inyector PoE montaje en pared",
+        "modelo": "UAP-AC-PRO-E",
+        "precio": 215,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-PRO-E.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-pro-e-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-pro-e_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-pro-e_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-OUTDOOR",
+        "nombre": "AccessPoint UniFi Outdoor AP",
+        "descripcion": "simultaneous dual-band 5Ghz/1300Mbps 2.4Ghz/450Mbps 802.11a/b/g/n/ac MIMO3x3 28dBm 2P 10/100/1000Mbps antennas integrated Poe Pasive 48v or 802.3at Supported Inc PoE 48v 0.5A Software y kit for Mount",
+        "modelo": "UAP-AC-OUTDOOR",
+        "precio": 745,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-OUTDOOR.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-outdoor-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-outdoor_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-outdoor_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-LITE-5",
+        "nombre": "Access Point UAP-AC- LITE-5 para exterior",
+        "descripcion": "867 Mbps (Paquete de 5)",
+        "modelo": "UAP-AC-LITE-5",
+        "precio": 589,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-LITE-5.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-lite-5-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lite-5_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lite-5_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-LR-5",
+        "nombre": "Access Point UAP- AC-LR-5 Long Range 5",
+        "descripcion": "de 867 Mbps de doble banda (Paquete de 5)",
+        "modelo": "UAP-AC-LR-5",
+        "precio": 725,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-LR-5.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-lr-5-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lr-5_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-lr-5_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-AC-3",
+        "nombre": "AccessPoint KIT DE 3 UAP-AC",
+        "descripcion": "Kit de 3 Access Points UAP-AC",
+        "modelo": "UAP-AC-3",
+        "precio": 1299,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-3.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-3-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-3_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-3_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-AC"
+      },
+      {
+        "id": "UAP-nanoHD",
+        "nombre": "Access Point UAP- nanoHD 1733 Mbps",
+        "descripcion": "de Wi-Fi, doble banda, alimentación cc, instalable en pared/techo, 802.11a/b/g/n/ac Wave 2, Ethernet (PoE), monteaje en pared, color Blanco",
+        "modelo": "UAP-nanoHD",
+        "precio": 249,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-NANOHD.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-nanohd-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-nanohd_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-nanohd_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP",
+        "nombre": "AccessPoint de 300 Mbps 802.11b/g/n",
+        "descripcion": "potencia 100 mW MIMO",
+        "modelo": "UAP",
+        "precio": 99,
+        "url": "",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-LR",
+        "nombre": "Access Point UAP UniFi",
+        "descripcion": "de 300Mbps, b/g/n MIMO 2x2, potencia 500 mW , incluye PoE , Software y kit de montaje",
+        "modelo": "UAP-LR",
+        "precio": 137,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-LR.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-lr-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-lr_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-lr_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-PRO",
+        "nombre": "Access Point de 450 Mbps de doble banda",
+        "descripcion": "2.4/5.8 GHz802.11a/b/g/n potencia 1,000 mW MIMO 3x3",
+        "modelo": "UAP-PRO",
+        "precio": 336,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-PRO.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-pro-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-pro_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-pro_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-OUTDOOR5",
+        "nombre": "AccessPoint para exteriores de 300 Mbps",
+        "descripcion": "5.8 GHz 802.11a/n potencia 500 mW MIMO , incluye 02 antenas de 6 dBi",
+        "modelo": "UAP-OUTDOOR5",
+        "precio": 189,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-OUTDOOR5.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-outdoor5-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-outdoor5_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-outdoor5_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-OUTDOOR+",
+        "nombre": "Access Point para exteriores de 300 Mbps",
+        "descripcion": "2.4 GHz 802.11b/g/n potencia 500 mW MIMO , incluye 02 antenas de 6 dBi",
+        "modelo": "UAP-OUTDOOR+",
+        "precio": 258,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-OUTDOOR+.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-outdoor-plus-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-outdoor-plus_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-outdoor-plus_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-3",
+        "nombre": "Access Point KIT DE 3 UAP UNIFI",
+        "descripcion": "Kit de 3 Access Points UAP UniFi",
+        "modelo": "UAP-3",
+        "precio": 299,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-3.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-3-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-3_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-3_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-LR-3",
+        "nombre": "AccessPoint UAP-LR Pack de 03",
+        "descripcion": "velocidad 300Mbps, b/g/n, MIMO 2x2, potencia 500 mW , incluye PoE , Software y kit de montaje",
+        "modelo": "UAP-LR-3",
+        "precio": 379,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-LR-3.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-lr-3-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-lr-3_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-lr-3_front_large.jpg"
+        ],
+        "categoria_producto": "UAP"
+      },
+      {
+        "id": "UAP-IW",
+        "nombre": "AccessPoint de pared (Faceplate) 150 Mbps",
+        "descripcion": "802.11b/g/n MIMO, soporta PoE",
+        "modelo": "UAP-IW",
+        "precio": 102,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-IW.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-iw-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-iw_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-iw_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-IW"
+      },
+      {
+        "id": "UAP-AC-IW",
+        "nombre": "AccessPoint UniFi InWall",
+        "descripcion": "de Doble banda 5GHz / 2.4 GHz, 802.11a/b/g/n/ac, MIMO2x2, 01 Antena de doble banda de 2,4 GHz: 1 dBi /22dBm/ 300 Mbps, 5 GHz : 2 dBi / 22dBm / 867 Mbps, 03 puertos Ethernet 10/100/1000 Mbps, WEP, WPA-PSK, WPA-Enterprise (WPA/WPA2, TKIP/ AES), soporta 802.3at PoE+",
+        "modelo": "UAP-AC-IW",
+        "precio": 150,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-IW.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-iw-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-iw_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-iw_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-IW"
+      },
+      {
+        "id": "UAP-AC-IW-PRO",
+        "nombre": "Access Point UAP- AC-IW-PRO",
+        "descripcion": "de 1300 Mbps de doble banda-montaje en pared, Ethernet (PoE), monteaje en pared",
+        "modelo": "UAP-AC-IW-PRO",
+        "precio": 290,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-AC-IW-PRO.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-ac-iw-pro-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-iw-pro_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-ac-iw-pro_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-IW"
+      },
+      {
+        "id": "UAP-IW-5",
+        "nombre": "Access Point UAP- AC-IW-5",
+        "descripcion": "de 867 Mbps de doble banda -montaje en pared, Ethernet (PoE), monteaje en pared, (Paquete de 5 )",
+        "modelo": "UAP-IW-5",
+        "precio": 709,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/UAP-IW-5.html",
+        "imagen_principal": "https://web.netperu100.com/ubiquiti/images/uap-iw-5-large.png",
+        "subimagenes": [
+          "https://web.netperu100.com/ubiquiti/images/uap-iw-5_back_large.jpg",
+          "https://web.netperu100.com/ubiquiti/images/uap-iw-5_front_large.jpg"
+        ],
+        "categoria_producto": "UAP-IW"
+      }
+    ]
+  }
+}
