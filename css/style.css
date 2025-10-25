@@ -4,9 +4,23 @@ body {
   font-family: 'Inter', sans-serif;
 }
 
+/* Navbar specific styles */
+.search-modal-bg {
+  background-color: rgba(0, 0, 0, 0.575);
+}
+
+/* SVG Gray Filter - High specificity to override Tailwind */
+.navbar-ul .svg-gray,
+.navbar-ul img.svg-gray {
+  filter: grayscale(100%) brightness(0.7);
+}
+
+/* Alternative approach using data attribute for higher specificity */
+img[class*="svg-gray"] {
+  filter: grayscale(100%) brightness(0.7);
+}
 
 .scrollbar-hide {
-    scrollbar-width: none; /* Para Firefox */
     -ms-overflow-style: none; /* Para IE y Edge */
   }
   
