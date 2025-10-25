@@ -89,6 +89,21 @@
         "categoria_producto": "U6"
       },
       {
+        "id": "U6+",
+        "nombre": "Access Point AC U6+ Plus de doble banda",
+        "descripcion": "2,4/5 GHz ac/ax Wi-Fi 6, MU-MIMO velocidad 2.4 Gbps, 01 puerto Ethernet 10/100/1000Mbps, soporta PoE 802.3 af, no incluye Inyector PoE",
+        "modelo": "U6+",
+        "precio": 139,
+        "url": "https://www.ds3comunicaciones.com/ubiquiti/unifi/U6+.html",
+        "imagen_principal": "icons/images/u6-plus/u6-plus-2.png",
+        "subimagenes": [
+          "icons/images/u6-plus/u6-plus_back_large.png",
+          "icons/images/u6-plus/u6-plus_front_large.png",
+          "icons/images/u6-plus/u6-plus-3.png"
+        ],
+        "categoria_producto": "U6"
+      },
+      {
         "id": "U6-IW",
         "nombre": "Access Point U6 In-Wall",
         "descripcion": "de doble banda, soporta Wi-fi 6, 01 puerto GbE RJ45 (entrada PoE), 04 puertos GbE RJ45, incluido uno compatible con salida PoE, tasa de rendimiento agregado de 5,3 Gbps, no incluye Inyector PoE (compatible U-POE-AF)",

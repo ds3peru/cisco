@@ -13,6 +13,11 @@ async function loadRelatedProducts() {
       dataSource = './js/database/ubiquiti/ubiquiti.json';
       currentProductId = 'U6-LITE';
       productFilter = 'ubiquiti';
+    } else if (currentPage.includes('U6+.html')) {
+      // para páginas de Ubiquiti U6+
+      dataSource = './js/database/ubiquiti/ubiquiti.json';
+      currentProductId = 'U6+';
+      productFilter = 'ubiquiti';
     } else {
       // Para páginas de AMP (por defecto)
       dataSource = './js/database/database.json';
