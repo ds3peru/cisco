@@ -13,3 +13,29 @@ body {
 .scrollbar-hide::-webkit-scrollbar {
     display: none; /* Para Chrome, Safari y Opera */
   }
+
+@keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+  }
+  
+  .animate-marquee {
+      display: flex;
+      width: max-content; /* Fuerza a que los hijos se alineen en una sola fila larga */
+      animation: marquee 45s linear infinite; /* Ajusta la velocidad aquí (más segundos = más lento) */
+  }
+  
+  /* Pausar al pasar el mouse */
+  .animate-marquee:hover {
+      animation-play-state: paused;
+  }
+  
+  /* Máscaras de desvanecimiento lateral */
+  .fade-mask-x {
+      pointer-events: none;
+      z-index: 10;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 80px; /* Ancho del degradado */
+  }
