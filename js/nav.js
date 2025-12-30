@@ -143,3 +143,5 @@ function addDynamicStyles() {
     `;
     document.head.appendChild(style);
 }
+
+
