@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Joseph Ruiz">
+<title>Cable UTP AMP Cat 6 CMR 23AWG 305m — 6-1427200-4 | DS3 Comunicaciones</title>
+<style>
+:root{--azul:#003366;--rojo:#E8001C;--azul-bg:#EEF3FA;--gris-bg:#F0F3F8;--gris-lnea:#DDE3EC;--txt-muted:#6B7280}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;color:#1a1a2e;background:#fff;font-size:15px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+
+/* TOP BAR */
+.top-bar{background:var(--azul);color:#fff;font-size:12px;padding:6px 0}
+.top-bar .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.top-bar-left{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.top-bar-left a{color:#cce0ff;display:flex;align-items:center;gap:4px}
+.top-bar-left a:hover{color:#fff}
+.top-bar-right{display:flex;align-items:center;gap:8px}
+.tb-btn{padding:4px 12px;border-radius:4px;font-size:12px;font-weight:600;cursor:pointer;border:none;transition:opacity .2s}
+.tb-btn-wa{background:#25D366;color:#fff}
+.tb-btn-cot{background:var(--rojo);color:#fff}
+.tb-btn:hover{opacity:.85}
+
+/* HEADER */
+.header{background:#fff;border-bottom:2px solid var(--gris-lnea);position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.header .container{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px}
+.header-logo{display:flex;flex-direction:column;gap:2px;flex-shrink:0}
+.header-logo img{height:48px;width:auto}
+.header-logo-sub{font-size:10px;color:var(--txt-muted);white-space:nowrap}
+.header-search{flex:1;max-width:520px;position:relative}
+.header-search input{width:100%;padding:9px 44px 9px 14px;border:2px solid var(--gris-lnea);border-radius:6px;font-size:14px;outline:none;transition:border-color .2s}
+.header-search input:focus{border-color:var(--azul)}
+.header-search button{position:absolute;right:0;top:0;height:100%;width:42px;background:var(--azul);border:none;border-radius:0 6px 6px 0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.header-search button svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.5}
+.header-actions{display:flex;align-items:center;gap:4px;margin-left:auto}
+.hdr-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 10px;border-radius:6px;cursor:pointer;border:none;background:transparent;font-size:10px;color:#555;transition:background .2s}
+.hdr-btn:hover{background:var(--azul-bg)}
+.hdr-btn svg{width:22px;height:22px;fill:none;stroke:#333;stroke-width:1.8}
+.hdr-btn-cart{position:relative}
+.cart-badge{position:absolute;top:-2px;right:6px;background:var(--rojo);color:#fff;font-size:9px;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+
+/* NAV */
+.nav{background:var(--azul);overflow-x:auto}
+.nav .container{display:flex;gap:0;align-items:stretch}
+.nav-link{color:#cce0ff;padding:11px 16px;font-size:13px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s;display:block}
+.nav-link:hover,.nav-link.active{background:rgba(255,255,255,.12);color:#fff}
+
+/* CONTAINER */
+.container{max-width:1280px;margin:0 auto;padding:0 clamp(12px,3vw,32px)}
+
+/* BREADCRUMB */
+.breadcrumb{padding:12px 0;font-size:13px;color:var(--txt-muted)}
+.breadcrumb a{color:var(--azul)}
+.breadcrumb a:hover{color:var(--rojo)}
+.breadcrumb span{margin:0 6px;color:var(--gris-lnea)}
+
+/* PAGE LAYOUT */
+.page-body{display:grid;grid-template-columns:220px 1fr;gap:24px;padding-bottom:40px;align-items:start}
+
+/* SIDEBAR */
+.side-card{background:#fff;border:1px solid var(--gris-lnea);border-radius:8px;overflow:hidden;margin-bottom:16px}
+.side-title{background:var(--azul);color:#fff;font-size:13px;font-weight:700;padding:10px 14px;letter-spacing:.02em;text-transform:uppercase}
+.side-list{padding:6px 0}
+.side-link{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;font-size:13px;color:#333;transition:background .2s}
+.side-link:hover,.side-link.active{background:var(--azul-bg);color:var(--azul)}
+.side-link.active{font-weight:600}
+.side-link .count{font-size:11px;color:var(--txt-muted);background:var(--gris-bg);padding:2px 7px;border-radius:10px}
+
+/* PRODUCT SECTION */
+.prod-section{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px}
+
+/* IMAGE AREA */
+.prod-images{}
+.main-img-wrap{background:var(--azul-bg);border-radius:10px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-in;margin-bottom:10px;overflow:hidden;border:1px solid var(--gris-lnea)}
+.main-img-wrap img{max-height:300px;width:100%;object-fit:contain;transition:transform .3s}
+.main-img-wrap:hover img{transform:scale(1.05)}
+.thumb-row{display:flex;gap:8px}
+.thumb{width:72px;height:72px;border:2px solid var(--gris-lnea);border-radius:6px;background:var(--azul-bg);overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:4px;transition:border-color .2s}
+.thumb:hover,.thumb.active{border-color:var(--azul)}
+.thumb img{width:100%;height:100%;object-fit:contain}
+
+/* PRODUCT INFO */
+.prod-info{}
+.prod-info-brand{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.brand-logo-sm img{height:20px;width:auto}
+.prod-info-badge{background:var(--azul-bg);color:var(--azul);font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px;border:1px solid var(--gris-lnea)}
+.prod-info h1{font-size:20px;font-weight:800;color:#111;line-height:1.3;margin-bottom:6px}
+.prod-sku-line{font-size:12px;color:var(--txt-muted);margin-bottom:14px}
+.prod-sku-line strong{color:#333}
+.prod-price-block{display:flex;align-items:baseline;gap:8px;margin-bottom:16px;padding:14px;background:var(--azul-bg);border-radius:8px;border:1px solid var(--gris-lnea)}
+.prod-price-big{font-size:32px;font-weight:900;color:var(--azul)}
+.prod-price-unit{font-size:13px;color:var(--txt-muted)}
+
+/* COLOR SWATCHES */
+.color-label{font-size:13px;font-weight:600;color:#333;margin-bottom:8px}
+.color-swatches{display:flex;gap:8px;margin-bottom:16px}
+.swatch{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:border-color .2s}
+.swatch:hover,.swatch.active{border-color:var(--azul)}
+.swatch-white{background:#f5f5f5;box-shadow:0 0 0 1px #ccc inset}
+.swatch-gray{background:#8a8a8a}
+.swatch-blue{background:#2563eb}
+
+/* QUICK SPECS */
+.quick-specs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:16px}
+.spec-chip{background:var(--gris-bg);border-radius:6px;padding:6px 10px;font-size:12px;display:flex;align-items:center;gap:6px}
+.spec-chip svg{width:13px;height:13px;stroke:var(--azul);fill:none;stroke-width:2;flex-shrink:0}
+
+/* ACTION BUTTONS */
+.action-btns{display:flex;gap:10px;margin-bottom:16px}
+.btn-comprar{flex:1;background:var(--rojo);color:#fff;padding:13px 20px;border-radius:7px;font-size:15px;font-weight:700;border:none;cursor:pointer;transition:opacity .2s}
+.btn-comprar:hover{opacity:.88}
+.btn-wa{flex:1;background:#25D366;color:#fff;padding:13px 20px;border-radius:7px;font-size:15px;font-weight:700;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:opacity .2s}
+.btn-wa:hover{opacity:.88}
+.btn-wa svg{width:18px;height:18px;fill:currentColor}
+.btn-pdf{width:100%;background:var(--azul-bg);color:var(--azul);padding:10px;border-radius:7px;font-size:13px;font-weight:600;border:1px solid var(--gris-lnea);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s}
+.btn-pdf:hover{background:#dde8f5}
+.btn-pdf svg{width:16px;height:16px;stroke:var(--azul);fill:none;stroke-width:2}
+
+/* TABS */
+.tabs{border-bottom:2px solid var(--gris-lnea);display:flex;gap:0;margin-bottom:0}
+.tab-btn{padding:10px 20px;font-size:14px;font-weight:600;color:var(--txt-muted);cursor:pointer;border:none;background:transparent;border-bottom:2px solid transparent;margin-bottom:-2px;transition:color .2s,border-color .2s}
+.tab-btn:hover{color:var(--azul)}
+.tab-btn.active{color:var(--azul);border-bottom-color:var(--azul)}
+.tab-panel{display:none;padding:20px 0}
+.tab-panel.active{display:block}
+
+/* DESCRIPTION */
+.desc-text{font-size:14px;line-height:1.8;color:#333;margin-bottom:14px}
+.app-list{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.app-item{display:flex;align-items:center;gap:8px;font-size:13px;padding:7px 10px;background:var(--azul-bg);border-radius:6px}
+.app-item svg{width:14px;height:14px;stroke:var(--azul);fill:none;stroke-width:2.5;flex-shrink:0}
+
+/* SPECS TABLE */
+.specs-table{width:100%;border-collapse:collapse;font-size:13px}
+.specs-table tr:nth-child(even){background:var(--gris-bg)}
+.specs-table td{padding:9px 14px;border-bottom:1px solid var(--gris-lnea)}
+.specs-table td:first-child{font-weight:600;color:#333;width:40%;background:var(--azul-bg)}
+.specs-table tr:last-child td{border-bottom:none}
+
+/* DOWNLOADS */
+.dl-card{display:flex;align-items:center;gap:14px;padding:16px;border:1px solid var(--gris-lnea);border-radius:8px;background:#fff;transition:border-color .2s}
+.dl-card:hover{border-color:var(--azul)}
+.dl-icon{width:48px;height:48px;background:#fee2e2;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.dl-icon svg{width:24px;height:24px;stroke:var(--rojo);fill:none;stroke-width:1.8}
+.dl-info strong{display:block;font-size:14px;color:#111;margin-bottom:3px}
+.dl-info span{font-size:12px;color:var(--txt-muted)}
+.dl-btn{margin-left:auto;background:var(--azul);color:#fff;padding:8px 16px;border-radius:6px;font-size:12px;font-weight:700;white-space:nowrap;transition:opacity .2s}
+.dl-btn:hover{opacity:.85}
+
+/* SECTION HEADERS */
+.sec-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.sec-title{font-size:18px;font-weight:700;color:var(--azul);position:relative;padding-left:12px}
+.sec-title::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:4px;height:70%;background:var(--rojo);border-radius:2px}
+.sec-link{font-size:13px;color:var(--azul);font-weight:600;display:flex;align-items:center;gap:4px}
+.sec-link:hover{color:var(--rojo)}
+
+/* PRODUCT GRID */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px}
+.prod-card{background:#fff;border:1px solid var(--gris-lnea);border-radius:8px;overflow:hidden;transition:box-shadow .2s,transform .2s;display:flex;flex-direction:column}
+.prod-card:hover{box-shadow:0 4px 20px rgba(0,51,102,.12);transform:translateY(-2px)}
+.prod-img-wrap{background:var(--azul-bg);aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative;padding:12px}
+.prod-img-wrap img{max-height:140px;width:100%;object-fit:contain}
+.prod-badges{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:4px}
+.badge{display:inline-block;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;letter-spacing:.03em}
+.badge-top{background:var(--rojo);color:#fff}
+.badge-new{background:#059669;color:#fff}
+.badge-sale{background:#d97706;color:#fff}
+.badge-stock{background:#2563eb;color:#fff}
+.badge-cur{background:#6b21a8;color:#fff}
+.prod-body{padding:12px;flex:1}
+.prod-brand{font-size:10px;font-weight:700;color:var(--txt-muted);letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.prod-name{font-size:13px;font-weight:600;color:#222;line-height:1.4;margin-bottom:6px}
+.prod-sku{font-size:11px;color:var(--txt-muted)}
+.prod-foot{padding:10px 12px;border-top:1px solid var(--gris-lnea);display:flex;align-items:center;justify-content:space-between}
+.prod-price{font-size:16px;font-weight:800;color:var(--azul)}
+.prod-price span{font-size:11px;font-weight:400;color:var(--txt-muted)}
+.prod-cta{background:var(--azul);color:#fff;border:none;border-radius:5px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer;transition:background .2s}
+.prod-cta:hover{background:#004a99}
+
+/* TRUST STRIP */
+.trust-strip{background:var(--azul-bg);border:1px solid var(--gris-lnea);border-radius:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:32px;overflow:hidden}
+.trust-card{padding:20px 16px;text-align:center;border-right:1px solid var(--gris-lnea)}
+.trust-card:last-child{border-right:none}
+.trust-card svg{width:32px;height:32px;stroke:var(--azul);fill:none;stroke-width:1.7;margin:0 auto 8px}
+.trust-card strong{display:block;font-size:14px;color:var(--azul);font-weight:700;margin-bottom:3px}
+.trust-card span{font-size:12px;color:var(--txt-muted)}
+
+/* FOOTER */
+footer{background:#001a3a;color:#a0b4c8}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding:48px 0 32px}
+.footer-col h4{color:#fff;font-size:14px;font-weight:700;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid #1d3a5c}
+.footer-col p,.footer-col li,.footer-col a{font-size:13px;line-height:1.8;color:#a0b4c8}
+.footer-col a:hover{color:#7ec8f7}
+.footer-col li{padding:2px 0}
+.footer-logo{margin-bottom:12px}
+.footer-logo img{height:40px;width:auto}
+.footer-contact-item{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;font-size:13px}
+.footer-contact-item svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;stroke:#7ec8f7;fill:none;stroke-width:1.8}
+.footer-social{display:flex;gap:10px;margin-top:14px}
+.footer-social a{width:34px;height:34px;border-radius:6px;background:#1d3a5c;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.footer-social a:hover{background:var(--azul)}
+.footer-social svg{width:16px;height:16px;fill:#a0b4c8}
+.footer-bottom{border-top:1px solid #1d3a5c;padding:16px 0;display:flex;align-items:center;justify-content:space-between;font-size:12px;flex-wrap:wrap;gap:8px}
+.footer-bottom a{color:#7ec8f7}
+.footer-bottom a:hover{color:#fff}
+
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;bottom:20px;right:20px;z-index:999;width:52px;height:52px;background:#25D366;border-radius:50%;display:none;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .2s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+
+/* IMAGE MODAL */
+.img-modal{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px}
+.img-modal.open{display:flex}
+.img-modal img{max-width:90vw;max-height:90vh;object-fit:contain;border-radius:8px}
+.modal-close{position:absolute;top:20px;right:24px;background:rgba(255,255,255,.15);border:none;color:#fff;font-size:28px;cursor:pointer;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;line-height:1}
+.modal-close:hover{background:rgba(255,255,255,.3)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .page-body{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .prod-section{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-strip{grid-template-columns:repeat(2,1fr)}
+  .trust-card:nth-child(2){border-right:none}
+  .trust-card:nth-child(3){border-top:1px solid var(--gris-lnea);border-right:1px solid var(--gris-lnea)}
+  .app-list{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .top-bar .container{flex-direction:column;align-items:flex-start}
+  .header .container{flex-wrap:wrap}
+  .header-search{order:3;width:100%;max-width:100%}
+  .prod-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .wa-float{display:flex}
+  .action-btns{flex-direction:column}
+  .quick-specs{grid-template-columns:1fr}
+}
+@media(max-width:400px){
+  .prod-grid{grid-template-columns:1fr}
+  .trust-strip{grid-template-columns:1fr}
+  .trust-card{border-right:none !important;border-bottom:1px solid var(--gris-lnea)}
+}
+</style>
+</head>
+<body>
+
+<!--
+  Propuesta de diseño alternativo — sin frameworks externos
+  Producto: Cable UTP AMP Categoría 6 CMR 23AWG (6-1427200-4)
+  Sistema de diseño: CSS puro con custom properties (--azul, --rojo, --azul-bg)
+
+  Diferenciadores respecto al ejercicio base:
+  - Sin dependencia de Tailwind ni Bootstrap
+  - Sistema de tokens de color y tipografía propio
+  - Layout 2 columnas (sidebar + contenido)
+  - 3 pestañas: Descripción / Especificaciones / Descargas
+  - Mayor control visual y menor peso de carga
+
+  Autor: Joseph Ruiz
+-->
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <a href="tel:5334339">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.04 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 14.92z"/></svg>
+        533-4339
+      </a>
+      <a href="tel:996533223">996-533-223</a>
+      <a href="tel:994428965">994-428-965</a>
+      <a href="mailto:netperu100@hotmail.com">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        netperu100@hotmail.com
+      </a>
+      <span style="color:rgba(255,255,255,.55)">Lun-Sab 9am-7pm</span>
+    </div>
+    <div class="top-bar-right">
+      <a href="https://wa.me/51996533223" target="_blank"><button class="tb-btn tb-btn-wa">WhatsApp</button></a>
+      <button class="tb-btn tb-btn-cot">Cotizar</button>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <a href="/" class="header-logo">
+      <img src="https://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg" alt="DS3 Comunicaciones">
+      <span class="header-logo-sub">Distribuidores autorizados &middot; Lima, Peru</span>
+    </a>
+    <div class="header-search">
+      <form action="https://www.ds3comunicaciones.com/find.html" method="get">
+        <input type="text" name="q" placeholder="Buscar productos, modelos, marcas...">
+        <button type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="header-actions">
+      <button class="hdr-btn">
+        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+        Lista
+      </button>
+      <button class="hdr-btn hdr-btn-cart">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        <span class="cart-badge">0</span>
+        Carrito
+      </button>
+      <button class="hdr-btn">
+        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Cuenta
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <a href="#" class="nav-link active">Cable Cat6</a>
+    <a href="#" class="nav-link">Cable Cat6A</a>
+    <a href="#" class="nav-link">Cable Cat5e</a>
+    <a href="#" class="nav-link">Switch Cisco</a>
+    <a href="#" class="nav-link">Ubiquiti</a>
+    <a href="#" class="nav-link">MikroTik</a>
+    <a href="#" class="nav-link">Lista Precios AMP</a>
+  </div>
+</nav>
+
+<!-- BREADCRUMB + PAGE -->
+<div class="container">
+  <nav class="breadcrumb">
+    <a href="#">Inicio</a><span>&rsaquo;</span>
+    <a href="#">AMP</a><span>&rsaquo;</span>
+    <a href="#">Cable Cat 6</a><span>&rsaquo;</span>
+    <span style="color:#333">6-1427200-4</span>
+  </nav>
+
+  <div class="page-body">
+
+    <!-- SIDEBAR -->
+    <aside>
+      <div class="side-card">
+        <div class="side-title">Cables AMP</div>
+        <ul class="side-list">
+          <li><a href="#" class="side-link active">Cable Cat 6</a></li>
+          <li><a href="#" class="side-link">Cable Cat 6A</a></li>
+          <li><a href="#" class="side-link">Cable Cat 5e</a></li>
+          <li><a href="#" class="side-link">Patch Panel</a></li>
+          <li><a href="#" class="side-link">Conectores</a></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <div class="side-title">Contacto</div>
+        <div style="padding:14px">
+          <p style="font-size:12px;color:var(--txt-muted);margin-bottom:10px">Solicita tu cotizacion ahora</p>
+          <a href="https://wa.me/51996533223?text=Hola,%20quiero%20informacion%20del%20cable%206-1427200-4" target="_blank" style="display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;padding:10px 14px;border-radius:6px;font-size:13px;font-weight:700;margin-bottom:8px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.135 1.534 5.872L0 24l6.29-1.503A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.574-.487-5.072-1.339l-.364-.216-3.734.892.933-3.64-.237-.38A9.948 9.948 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            WhatsApp
+          </a>
+          <a href="tel:5334339" style="display:flex;align-items:center;gap:8px;background:var(--azul);color:#fff;padding:9px 14px;border-radius:6px;font-size:13px;font-weight:600;margin-bottom:8px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.04 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 14.92z"/></svg>
+            533-4339
+          </a>
+          <a href="https://www.ds3comunicaciones.com/AMP/6-1427200-X_.pdf" target="_blank" style="display:flex;align-items:center;gap:8px;background:var(--gris-bg);color:#333;padding:9px 14px;border-radius:6px;font-size:13px;font-weight:600;border:1px solid var(--gris-lnea)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            Ficha Tecnica PDF
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+      <!-- PRODUCT SECTION -->
+      <div class="prod-section">
+
+        <!-- IMAGES -->
+        <div class="prod-images">
+          <div class="main-img-wrap" id="mainImgWrap" onclick="openModal(this.querySelector('img').src)">
+            <img id="mainImg" src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg" alt="Cable UTP AMP Cat 6 CMR 6-1427200-4">
+          </div>
+          <div class="thumb-row">
+            <div class="thumb active" onclick="swapImg(this,'https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg')">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg" alt="Cable vista 1">
+            </div>
+            <div class="thumb" onclick="swapImg(this,'https://www.ds3comunicaciones.com/AMP/images/Caja.jpg')">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg" alt="Cable caja">
+            </div>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="prod-info">
+          <div class="prod-info-brand">
+            <div class="brand-logo-sm">
+              <img src="http://www.ds3comunicaciones.com/belden/images/amp_logo2-91x20.jpg" alt="AMP NetConnect">
+            </div>
+            <span class="prod-info-badge">Distribuidor Autorizado</span>
+          </div>
+          <h1>Cable UTP AMP Categoria 6, Chaqueta CMR 23 AWG, 305 m (1000 ft)</h1>
+          <div class="prod-sku-line">Modelo: <strong>6-1427200-4</strong> &nbsp;|&nbsp; SKU: AMP-6142720004</div>
+
+          <div class="prod-price-block">
+            <div class="prod-price-big">U$ 187</div>
+            <div class="prod-price-unit">/ rollo (305 m)</div>
+          </div>
+
+          <div class="color-label">Color disponible:</div>
+          <div class="color-swatches">
+            <div class="swatch swatch-white active" title="Blanco" onclick="selectSwatch(this)"></div>
+            <div class="swatch swatch-gray" title="Gris" onclick="selectSwatch(this)"></div>
+            <div class="swatch swatch-blue" title="Azul" onclick="selectSwatch(this)"></div>
+          </div>
+
+          <div class="quick-specs">
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              23 AWG cobre solido
+            </div>
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              305 m sin empalmes
+            </div>
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              CMR (NEC Art.800)
+            </div>
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              4 pares UTP
+            </div>
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Gigabit Ethernet
+            </div>
+            <div class="spec-chip">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4"/></svg>
+              TIA/EIA-568-B.2-1
+            </div>
+          </div>
+
+          <div class="action-btns">
+            <button class="btn-comprar" onclick="window.open('https://wa.me/51996533223?text=Quiero%20comprar%20cable%206-1427200-4','_blank')">Comprar ahora</button>
+            <a href="https://wa.me/51996533223?text=Cotizacion%20cable%206-1427200-4" target="_blank" class="btn-wa">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.135 1.534 5.872L0 24l6.29-1.503A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.574-.487-5.072-1.339l-.364-.216-3.734.892.933-3.64-.237-.38A9.948 9.948 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Cotizar
+            </a>
+          </div>
+          <a href="https://www.ds3comunicaciones.com/AMP/6-1427200-X_.pdf" target="_blank" class="btn-pdf">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            Descargar Ficha Tecnica PDF
+          </a>
+        </div>
+      </div>
+
+      <!-- TABS -->
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab(this,'desc')">Descripcion</button>
+        <button class="tab-btn" onclick="switchTab(this,'specs')">Especificaciones</button>
+        <button class="tab-btn" onclick="switchTab(this,'downloads')">Descargas</button>
+      </div>
+
+      <!-- DESCRIPTION TAB -->
+      <div class="tab-panel active" id="tab-desc">
+        <p class="desc-text">El Cable UTP AMP Categoria 6 con chaqueta CMR (Cable con Clasificacion para Uso en Muros) es la solucion de cableado estructurado de alto rendimiento de AMP NetConnect, disenado para instalaciones horizontales en edificios comerciales y corporativos.</p>
+        <p class="desc-text">Fabricado con conductores de cobre solido de 23 AWG con 4 pares trenzados sin apantallamiento (UTP), este cable supera los requerimientos de la norma TIA/EIA-568-B.2-1 y cumple con las especificaciones ISO/IEC 11801 Clase E, garantizando un rendimiento confiable para aplicaciones de alta velocidad.</p>
+        <p class="desc-text">Cada rollo contiene 305 metros (1000 pies) de cable continuo sin empalmes, lo que facilita la instalacion y reduce puntos de falla. La chaqueta CMR cumple con el Articulo 800 del NEC (NFPA 70), siendo apta para uso en instalaciones verticales entre pisos (riser) y zonas sin plenum.</p>
+        <p class="desc-text" style="font-weight:600;color:var(--azul)">Aplicaciones principales:</p>
+        <div class="app-list">
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Gigabit Ethernet (1000BASE-T)</div>
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Fast Ethernet (100BASE-TX)</div>
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>ATM 155 Mbps</div>
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Token Ring 4/16 Mbps</div>
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>VoIP (telefonia IP)</div>
+          <div class="app-item"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Video IP y CCTV</div>
+        </div>
+      </div>
+
+      <!-- SPECS TAB -->
+      <div class="tab-panel" id="tab-specs">
+        <table class="specs-table">
+          <tr><td>Numero de parte</td><td>6-1427200-4</td></tr>
+          <tr><td>Categoria</td><td>Cat 6 (Categoria 6)</td></tr>
+          <tr><td>Tipo de cable</td><td>UTP (Unshielded Twisted Pair)</td></tr>
+          <tr><td>Chaqueta / Rating</td><td>CMR — NEC Article 800 / NFPA 70</td></tr>
+          <tr><td>Calibre del conductor</td><td>23 AWG</td></tr>
+          <tr><td>Material del conductor</td><td>Cobre solido</td></tr>
+          <tr><td>Numero de pares</td><td>4 pares</td></tr>
+          <tr><td>Longitud por rollo</td><td>305 m (1000 ft) — sin empalmes</td></tr>
+          <tr><td>Colores disponibles</td><td>Blanco, Gris, Azul</td></tr>
+          <tr><td>Tension nominal</td><td>300 VAC / VDC</td></tr>
+          <tr><td>Velocidad de propagacion</td><td>70%</td></tr>
+          <tr><td>Temperatura de operacion</td><td>-20 degC a 60 degC</td></tr>
+          <tr><td>Temperatura de almacenamiento</td><td>-20 degC a 80 degC</td></tr>
+          <tr><td>Normas cumplidas</td><td>TIA/EIA-568-B.2-1 (supera), ISO/IEC 11801 Clase E</td></tr>
+          <tr><td>Certificacion</td><td>UL Listed, ETL Verified</td></tr>
+          <tr><td>Fabricante</td><td>AMP NetConnect (TE Connectivity)</td></tr>
+        </table>
+      </div>
+
+      <!-- DOWNLOADS TAB -->
+      <div class="tab-panel" id="tab-downloads">
+        <div class="dl-card">
+          <div class="dl-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          </div>
+          <div class="dl-info">
+            <strong>Ficha Tecnica — 6-1427200-X</strong>
+            <span>PDF &middot; AMP NetConnect &middot; Especificaciones completas</span>
+          </div>
+          <a href="https://www.ds3comunicaciones.com/AMP/6-1427200-X_.pdf" target="_blank" class="dl-btn">Descargar PDF</a>
+        </div>
+      </div>
+
+      <!-- ALSO AVAILABLE -->
+      <div style="margin-top:32px">
+        <div class="sec-hdr">
+          <h2 class="sec-title">Tambien disponible</h2>
+          <a href="#" class="sec-link">Ver todos &rarr;</a>
+        </div>
+        <div class="prod-grid">
+
+          <div class="prod-card">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg" alt="AMP 1859345-2">
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6 LSZH 305m</div>
+              <div class="prod-sku">1859345-2</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 179<span> /rollo</span></div>
+              <button class="prod-cta">Cotizar</button>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/1427254-4-1.jpg" alt="AMP 1427254-4">
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6 CM 305m</div>
+              <div class="prod-sku">1427254-4</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 139<span> /rollo</span></div>
+              <button class="prod-cta">Cotizar</button>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/219585-2_front.jpg" alt="AMP 219585-2">
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6 LSZH 23AWG 305m</div>
+              <div class="prod-sku">219585-2</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 159<span> /rollo</span></div>
+              <button class="prod-cta">Cotizar</button>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/1859218-2.jpg" alt="AMP 1859218-2">
+              <div class="prod-badges"><span class="badge badge-new">Nuevo</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6A Apantallado 305m</div>
+              <div class="prod-sku">1859218-2</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 229<span> /rollo</span></div>
+              <button class="prod-cta">Cotizar</button>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg" alt="AMP 1859381-2">
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6A LSZH IEC 305m</div>
+              <div class="prod-sku">1859381-2</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 259<span> /rollo</span></div>
+              <button class="prod-cta">Cotizar</button>
+            </div>
+          </div>
+
+          <div class="prod-card" style="border-color:var(--azul)">
+            <div class="prod-img-wrap">
+              <img src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg" alt="AMP 6-1427200-4">
+              <div class="prod-badges"><span class="badge badge-cur">Actual</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-brand">AMP NetConnect</div>
+              <div class="prod-name">Cable Cat 6 CMR 23AWG 305m</div>
+              <div class="prod-sku">6-1427200-4</div>
+            </div>
+            <div class="prod-foot">
+              <div class="prod-price">U$ 187<span> /rollo</span></div>
+              <button class="prod-cta" disabled style="opacity:.5;cursor:default">Actual</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TRUST STRIP -->
+      <div class="trust-strip">
+        <div class="trust-card">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <strong>Stock disponible</strong>
+          <span>Entrega inmediata</span>
+        </div>
+        <div class="trust-card">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          <strong>Envio a todo Peru</strong>
+          <span>Lima en 24h</span>
+        </div>
+        <div class="trust-card">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          <strong>Asesoria Tecnica</strong>
+          <span>Soporte especializado</span>
+        </div>
+        <div class="trust-card">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <strong>Distribuidores AMP</strong>
+          <span>Producto original</span>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <img src="https://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg" alt="DS3 Comunicaciones">
+        </div>
+        <p style="margin-bottom:14px">Distribuidores de redes y comunicaciones. Especialistas en infraestructura de red para empresas en Lima y todo el Peru.</p>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.04 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 14.92z"/></svg>
+          <span>533-4339 / 996-533-223 / 994-428-965</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:netperu100@hotmail.com">netperu100@hotmail.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Lima, Peru</span>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="#a0b4c8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/51996533223" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="#a0b4c8"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.135 1.534 5.872L0 24l6.29-1.503A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.574-.487-5.072-1.339l-.364-.216-3.734.892.933-3.64-.237-.38A9.948 9.948 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Cables AMP</h4>
+        <ul>
+          <li><a href="#">Cable Cat 6 CMR</a></li>
+          <li><a href="#">Cable Cat 6 LSZH</a></li>
+          <li><a href="#">Cable Cat 6 CM</a></li>
+          <li><a href="#">Cable Cat 6A</a></li>
+          <li><a href="#">Patch Panel</a></li>
+          <li><a href="#">Conectores RJ45</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#">Asesoria Tecnica</a></li>
+          <li><a href="#">Listas de Precios</a></li>
+          <li><a href="#">Soporte</a></li>
+          <li><a href="#">Acerca de Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:5334339">533-4339</a></li>
+          <li><a href="tel:996533223">996-533-223</a></li>
+          <li><a href="tel:994428965">994-428-965</a></li>
+          <li><a href="mailto:netperu100@hotmail.com">netperu100@hotmail.com</a></li>
+          <li>Lun-Sab 9am-7pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 DS3 Comunicaciones &middot; Todos los derechos reservados</span>
+      <div style="display:flex;gap:14px">
+        <a href="#">Facebook</a>
+        <a href="https://wa.me/51996533223">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/51996533223?text=Consulta%20cable%206-1427200-4" target="_blank" class="wa-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.558 4.135 1.534 5.872L0 24l6.29-1.503A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.847 0-3.574-.487-5.072-1.339l-.364-.216-3.734.892.933-3.64-.237-.38A9.948 9.948 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<!-- IMAGE MODAL -->
+<div class="img-modal" id="imgModal" onclick="closeModal()">
+  <button class="modal-close" onclick="closeModal()">&times;</button>
+  <img id="modalImg" src="" alt="Imagen ampliada">
+</div>
+
+<script>
+// Image swap
+function swapImg(thumb, src) {
+  document.getElementById('mainImg').src = src;
+  document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+  thumb.classList.add('active');
+}
+
+// Color swatch
+function selectSwatch(el) {
+  document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// Tabs
+function switchTab(btn, id) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-' + id).classList.add('active');
+}
+
+// Modal
+function openModal(src) {
+  document.getElementById('modalImg').src = src;
+  document.getElementById('imgModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('imgModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeModal();
+});
+</script>
+
+</body>
+</html>

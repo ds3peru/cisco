@@ -1,0 +1,947 @@
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Cable UTP AMP Categoria 6 Chaqueta CMR 23AWG 6-1427200-4 — 305m (1000ft). Supera TIA/EIA-568-B.2-1 e ISO/IEC 11801 Clase E. Soporta Gigabit Ethernet. DS3 Comunicaciones, Lima Perú." />
+  <meta name="keywords"
+    content="cable UTP AMP categoria 6, cable cat6 CMR, 6-1427200-4, AMP NetConnect, cable red peru, cat6 23AWG, ds3comunicaciones" />
+  <meta name="author" content="Joseph Ruiz" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- CSS base -->
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <title>Cable UTP AMP Categoría 6 CMR 23AWG 305m — 6-1427200-4 | DS3 Comunicaciones</title>
+
+  <style>
+    .scroll-snap-x { scroll-snap-type: x mandatory; }
+    .scroll-snap-x > * { scroll-snap-align: start; }
+    #img_main { transition: opacity 0.2s ease; }
+    #mobile-menu { transition: transform 0.3s ease-in-out; }
+    #wa-float { animation: pulse-wa 2.5s infinite; }
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+      50% { box-shadow: 0 0 0 10px rgba(37,211,102,0); }
+    }
+    details[open] summary svg.chevron { transform: rotate(90deg); }
+    details summary svg.chevron { transition: transform 0.2s; }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+<!--
+  Ejercicio: Migración a diseño responsive
+  Página original: ds3comunicaciones.com/AMP/index.html (producto 6-1427200-4)
+  Base utilizada: C9200L-24P-4G-E.html (template existente del repositorio)
+
+  Cambios aplicados:
+  - Conversión completa a layout responsive con Tailwind CSS
+  - Navbar con menú drawer para móvil
+  - Galería de imágenes con miniaturas interactivas
+  - Pestañas: Producto / Imágenes con acordeones de especificaciones
+  - Sección "También Disponible" con scroll horizontal en móvil
+  - Botón flotante de WhatsApp (solo móvil)
+  - Modal de búsqueda y modal de imagen ampliada
+
+  Propuesta adicional: ver 6-1427200-4-propuesta.html (diseño alternativo sin frameworks)
+
+  Autor: Joseph Ruiz
+-->
+
+<!-- nav -->
+<nav class="bg-white w-full shadow-md border sticky top-0 z-30">
+  <div class="container mx-auto px-4">
+
+    <!-- Desktop Navbar -->
+    <div class="hidden lg:flex justify-between items-center py-3">
+      <a href="https://www.ds3comunicaciones.com/index.html">
+        <img src="https://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg"
+          alt="DS3 Comunicaciones" class="h-12" />
+      </a>
+      <div class="flex space-x-6 text-black">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-phone-alt text-blue-600"></i>
+          <div>
+            <p class="text-xs font-bold leading-tight">533-4339</p>
+            <p class="text-xs font-bold leading-tight">994-428-965</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-phone-alt text-blue-600"></i>
+          <div>
+            <p class="text-xs font-bold leading-tight">996-533-223</p>
+            <p class="text-xs font-bold leading-tight">937-514-867</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-envelope text-blue-600"></i>
+          <span class="text-xs font-bold">netperu100@hotmail.com</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-map-marker-alt text-blue-600"></i>
+          <span class="text-xs font-bold">Lima, PERÚ</span>
+        </div>
+      </div>
+      <button id="search-button" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+        <i class="fas fa-search text-gray-700"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navbar -->
+    <div class="lg:hidden flex flex-col">
+      <div class="flex justify-between items-center py-2">
+        <div class="flex items-center gap-2">
+          <button id="mobile-menu-button" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+            <i class="fas fa-bars text-gray-700 text-lg"></i>
+          </button>
+          <a href="https://www.ds3comunicaciones.com/index.html">
+            <img src="https://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg"
+              alt="DS3 Comunicaciones" class="h-9" />
+          </a>
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="https://wa.me/994428965?text=Hola, necesito información sobre el cable AMP 6-1427200-4"
+            target="_blank"
+            class="flex items-center gap-1 bg-green-500 text-white text-xs font-semibold px-3 py-1.5 rounded-full hover:bg-green-600 transition-colors">
+            <i class="fab fa-whatsapp text-sm"></i>
+            Cotizar
+          </a>
+          <button id="mobile-search-button" class="p-2 border border-gray-300 rounded-md hover:bg-gray-100 transition-colors">
+            <i class="fas fa-search text-gray-700"></i>
+          </button>
+        </div>
+      </div>
+      <div class="flex items-center gap-4 pb-2 text-xs text-gray-600">
+        <span><i class="fas fa-phone-alt mr-1 text-blue-600"></i>994-428-965</span>
+        <span><i class="fas fa-phone-alt mr-1 text-blue-600"></i>996-533-223</span>
+        <span class="hidden sm:inline"><i class="fas fa-envelope mr-1 text-blue-600"></i>netperu100@hotmail.com</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- mobile drawer -->
+  <div id="mobile-menu"
+    class="fixed top-0 left-0 h-full w-80 bg-white shadow-2xl z-50 transform -translate-x-full overflow-y-auto">
+    <div class="flex justify-between items-center p-4 border-b bg-blue-600">
+      <img src="https://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg"
+        alt="DS3" class="h-8 brightness-0 invert" />
+      <button id="close-menu" class="text-white hover:text-gray-200">
+        <i class="fas fa-times text-2xl"></i>
+      </button>
+    </div>
+    <div class="px-5 py-4 space-y-1">
+      <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Cables AMP</p>
+      <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6"
+        class="flex items-center gap-2 w-full py-2.5 border-b text-sm font-medium text-blue-600 hover:text-blue-800">
+        <i class="fas fa-ethernet w-4"></i> Cable Cat 6
+      </a>
+      <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6a"
+        class="flex items-center gap-2 w-full py-2.5 border-b text-sm font-medium text-blue-600 hover:text-blue-800">
+        <i class="fas fa-network-wired w-4"></i> Cable Cat 6A
+      </a>
+      <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+        class="flex items-center gap-2 w-full py-2.5 border-b text-sm font-medium text-blue-600 hover:text-blue-800">
+        <i class="fas fa-plug w-4"></i> Cable Cat 5e
+      </a>
+      <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+        class="flex items-center gap-2 w-full py-2.5 border-b text-sm font-medium text-blue-600 hover:text-blue-800">
+        <i class="fas fa-server w-4"></i> Patch Panel
+      </a>
+      <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+        class="flex items-center gap-2 w-full py-2.5 border-b text-sm font-medium text-blue-600 hover:text-blue-800">
+        <i class="fas fa-link w-4"></i> Conectores RJ45
+      </a>
+
+      <details class="group mt-3">
+        <summary class="flex justify-between items-center cursor-pointer py-3 border-b font-bold text-gray-800 list-none">
+          Lista de Precios
+          <i class="fas fa-chevron-down text-gray-500 group-open:rotate-180 transition-transform"></i>
+        </summary>
+        <ul class="mt-2 space-y-1 pl-2">
+          <li><a href="https://www.ds3comunicaciones.com/AMP/precios_amp.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios AMP</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/cisco/precios_cisco.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios CISCO</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/panduit/precios_panduit.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios Panduit</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/siemon/precios_siemon.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios Siemon</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/ubiquiti/precios_ubiquiti.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios Ubiquiti</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/mikrotik/precios_mikrotik.html" target="_blank" class="block py-1.5 text-sm text-blue-600 hover:underline">Lista de precios Mikrotik</a></li>
+        </ul>
+      </details>
+
+      <div class="mt-4 pt-3 border-t">
+        <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Contacto</p>
+        <a href="https://wa.me/994428965" target="_blank"
+          class="flex items-center gap-2 py-2 text-sm text-gray-700 hover:text-green-600">
+          <i class="fas fa-phone-alt text-blue-600 w-4"></i> 994-428-965
+        </a>
+        <a href="https://wa.me/996533223" target="_blank"
+          class="flex items-center gap-2 py-2 text-sm text-gray-700 hover:text-green-600">
+          <i class="fas fa-phone-alt text-blue-600 w-4"></i> 996-533-223
+        </a>
+        <a href="mailto:netperu100@hotmail.com"
+          class="flex items-center gap-2 py-2 text-sm text-gray-700 hover:text-blue-600">
+          <i class="fas fa-envelope text-blue-600 w-4"></i> netperu100@hotmail.com
+        </a>
+        <div class="flex items-center gap-2 py-2 text-sm text-gray-700">
+          <i class="fas fa-map-marker-alt text-blue-600 w-4"></i> Lima, PERÚ
+        </div>
+        <div class="mt-2 text-xs text-gray-500">
+          <p>Lun–Vie: 9:00 – 18:00</p>
+          <p>Sáb: 9:00 – 13:00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+</nav>
+
+<!-- modal: search -->
+<section id="search-modal"
+  class="hidden fixed inset-0 z-50 items-start justify-center pt-10 px-4"
+  style="background-color: rgba(0,0,0,0.6);">
+  <div class="w-full max-w-xl flex gap-2">
+    <form method="get" action="https://www.ds3comunicaciones.com/find.html"
+      class="flex items-center w-full bg-white rounded-lg overflow-hidden shadow-xl border">
+      <i class="fas fa-search pl-3 text-gray-400"></i>
+      <input name="q" type="text" placeholder="Buscar productos..."
+        class="flex-1 outline-none px-3 py-3 text-sm" required />
+      <input type="hidden" name="cx" value="partner-pub-9265252540298851:f2549i3fi60" />
+      <input type="hidden" name="cof" value="FORID:10" />
+      <button type="submit" class="bg-blue-600 text-white px-4 py-3 text-sm font-medium hover:bg-blue-700 transition-colors">
+        Buscar
+      </button>
+    </form>
+    <button id="close-search" class="text-white text-2xl hover:text-gray-300 flex-shrink-0 self-center">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+</section>
+
+<!-- subnav -->
+<nav class="bg-white border-b border-gray-200 shadow-sm">
+  <div class="flex overflow-x-auto scrollbar-hide md:justify-evenly px-3 py-1.5 gap-1">
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 bg-blue-50 border border-blue-200 text-blue-700">
+      <i class="fas fa-ethernet text-sm"></i>
+      <span class="text-xs font-semibold whitespace-nowrap">Cable Cat 6</span>
+    </a>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6a"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 hover:bg-gray-100 text-gray-600 transition-colors">
+      <i class="fas fa-network-wired text-sm"></i>
+      <span class="text-xs font-medium whitespace-nowrap">Cable Cat 6A</span>
+    </a>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 hover:bg-gray-100 text-gray-600 transition-colors">
+      <i class="fas fa-plug text-sm"></i>
+      <span class="text-xs font-medium whitespace-nowrap">Cable Cat 5e</span>
+    </a>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 hover:bg-gray-100 text-gray-600 transition-colors">
+      <i class="fas fa-server text-sm"></i>
+      <span class="text-xs font-medium whitespace-nowrap">Patch Panel</span>
+    </a>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 hover:bg-gray-100 text-gray-600 transition-colors">
+      <i class="fas fa-link text-sm"></i>
+      <span class="text-xs font-medium whitespace-nowrap">Conectores</span>
+    </a>
+    <a href="https://www.ds3comunicaciones.com/AMP/precios_amp.html"
+      class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg flex-shrink-0 hover:bg-gray-100 text-gray-600 transition-colors">
+      <i class="fas fa-list text-sm"></i>
+      <span class="text-xs font-medium whitespace-nowrap">Lista Precios AMP</span>
+    </a>
+  </div>
+</nav>
+
+<!-- main -->
+<main>
+
+  <!-- breadcrumb -->
+  <div class="bg-white border-b px-3 py-2 text-xs text-slate-600 flex items-center gap-1 overflow-x-auto scrollbar-hide whitespace-nowrap">
+    <a href="https://www.ds3comunicaciones.com/index.html" class="hover:text-blue-600 flex-shrink-0">
+      <i class="fa-solid fa-house"></i>
+    </a>
+    <i class="fa-solid fa-angle-right text-gray-300 flex-shrink-0 text-[0.7em]"></i>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html" class="hover:underline hover:text-blue-600 flex-shrink-0">AMP</a>
+    <i class="fa-solid fa-angle-right text-gray-300 flex-shrink-0 text-[0.7em]"></i>
+    <a href="https://www.ds3comunicaciones.com/AMP/index.html#cablecat6" class="hover:underline hover:text-blue-600 flex-shrink-0">Cable Cat 6</a>
+    <i class="fa-solid fa-angle-right text-gray-300 flex-shrink-0 text-[0.7em]"></i>
+    <span class="text-slate-800 font-semibold flex-shrink-0">6-1427200-4</span>
+  </div>
+
+  <div class="max-w-[1400px] mx-auto">
+    <div class="flex flex-col lg:flex-row">
+
+      <!-- sidebar: brands -->
+      <aside class="hidden lg:flex flex-col bg-white p-3 w-52 xl:w-60 flex-shrink-0 border-r h-[calc(100vh-120px)] sticky top-[120px] overflow-y-auto scrollbar-hide">
+        <h2 class="text-sm font-bold text-gray-800 mb-3 pb-2 border-b">Nuestras Marcas</h2>
+        <div class="space-y-1">
+          <a href="https://www.ds3comunicaciones.com/AMP/index.html"
+            class="flex items-center justify-center p-2 rounded-md bg-blue-50 border border-blue-200 mb-2">
+            <img src="http://www.ds3comunicaciones.com/belden/images/amp_logo2-91x20.jpg" alt="AMP"
+              class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/amphenol/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/belden/images/amphenol_logo-100x21.jpg" alt="Amphenol" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/belden/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/belden/images/Belden-Logo-93x15.jpg" alt="Belden" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/cisco/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/cisco/images/logo-cisco.gif" alt="Cisco" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/dahua/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/dahua/images/dahua_logo.jpg" alt="Dahua" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/dlink/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/belden/images/D-Link_Logo-100x26.jpg" alt="D-Link" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/mikrotik/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/belden/images/mikrotik_logo-100x24.png" alt="MikroTik" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/panduit/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/panduit/images/panduit_logo.jpg" alt="Panduit" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/siemon/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/siemon/images/siemon_logo1.GIF" alt="Siemon" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+          <a href="https://www.ds3comunicaciones.com/ubiquiti/index.html" class="flex items-center justify-center p-1.5 rounded-md hover:bg-gray-100 transition-all">
+            <img src="http://www.ds3comunicaciones.com/belden/images/ubnt_logo-100x47.png" alt="Ubiquiti" class="max-w-[90px] max-h-7 object-contain" />
+          </a>
+        </div>
+      </aside>
+
+      <div class="flex-1 min-w-0 bg-white">
+        <div class="p-3 sm:p-5 max-w-[860px] mx-auto">
+
+          <div class="flex flex-col md:flex-row gap-6">
+
+            <!-- gallery -->
+            <div class="md:w-5/12 flex-shrink-0">
+              <div class="bg-gray-50 rounded-xl border border-gray-200 p-4 flex items-center justify-center"
+                style="min-height: 280px;">
+                <img id="img_main"
+                  src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg"
+                  alt="Cable UTP AMP Cat 6 CMR 6-1427200-4"
+                  class="max-h-64 sm:max-h-72 max-w-full object-contain cursor-zoom-in"
+                  onclick="viewImage(this.src)" />
+              </div>
+              <div class="flex gap-3 mt-3 justify-center">
+                <button onclick="swapImage(this, 'https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg')"
+                  class="thumb-btn w-16 h-16 sm:w-20 sm:h-20 border-2 border-blue-500 rounded-lg p-1 overflow-hidden focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  <img src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg"
+                    alt="Vista cable" class="w-full h-full object-contain" />
+                </button>
+                <button onclick="swapImage(this, 'https://www.ds3comunicaciones.com/AMP/images/Caja.jpg')"
+                  class="thumb-btn w-16 h-16 sm:w-20 sm:h-20 border border-gray-200 rounded-lg p-1 overflow-hidden focus:outline-none focus:ring-2 focus:ring-blue-400 hover:border-blue-300 transition-colors">
+                  <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg"
+                    alt="Caja AMP 1000ft" class="w-full h-full object-contain" />
+                </button>
+              </div>
+              <!-- cta: mobile only -->
+              <div class="mt-4 md:hidden flex flex-col gap-2">
+                <div class="flex items-center gap-3">
+                  <span class="text-2xl font-extrabold text-blue-700">U$ 187.00</span>
+                  <span class="text-xs text-gray-500 mt-1">/ rollo 305 m</span>
+                </div>
+                <div class="flex gap-2">
+                  <a href="https://www.ds3comunicaciones.com/pedido.html" target="_blank"
+                    class="flex-1 flex items-center justify-center gap-2 bg-blue-600 text-white font-semibold rounded-lg px-4 py-3 hover:bg-blue-700 transition-colors text-sm">
+                    <i class="fas fa-shopping-cart"></i> Comprar ahora
+                  </a>
+                  <a href="https://wa.me/994428965?text=Hola, necesito información sobre el cable AMP 6-1427200-4"
+                    target="_blank"
+                    class="flex items-center justify-center gap-2 bg-green-500 text-white font-semibold rounded-lg px-4 py-3 hover:bg-green-600 transition-colors text-sm">
+                    <i class="fab fa-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- product info -->
+            <div class="md:w-7/12">
+              <div class="mb-2">
+                <img src="http://www.ds3comunicaciones.com/belden/images/amp_logo2-91x20.jpg" alt="AMP NetConnect"
+                  class="h-6 object-contain" />
+              </div>
+
+              <h1 class="text-lg sm:text-xl font-bold text-[#0D274D] leading-snug mb-3">
+                Cable UTP AMP Categoría 6, Chaqueta CMR 23 AWG, 305 m (1000 ft) — 6-1427200-4
+              </h1>
+
+              <div class="hidden md:flex items-center gap-4 mb-5 flex-wrap">
+                <span class="text-2xl font-extrabold text-blue-700">U$ 187.00</span>
+                <span class="text-sm text-gray-500">/ rollo 305 m</span>
+                <a href="https://www.ds3comunicaciones.com/pedido.html" target="_blank"
+                  class="flex items-center gap-2 bg-blue-600 text-white font-semibold rounded-lg px-5 py-2.5 hover:bg-blue-700 transition-colors text-sm">
+                  <i class="fas fa-shopping-cart"></i> Comprar ahora
+                </a>
+                <a href="https://wa.me/994428965?text=Hola, necesito información sobre el cable AMP 6-1427200-4"
+                  target="_blank"
+                  class="flex items-center gap-2 bg-green-500 text-white font-semibold rounded-lg px-5 py-2.5 hover:bg-green-600 transition-colors text-sm">
+                  <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+
+              <div class="flex items-center gap-2 mb-4">
+                <span class="text-xs font-semibold text-gray-600">Colores:</span>
+                <span class="w-5 h-5 rounded-full bg-white border-2 border-gray-300 shadow-sm" title="Blanco"></span>
+                <span class="w-5 h-5 rounded-full bg-gray-400 border-2 border-gray-300 shadow-sm" title="Gris"></span>
+                <span class="w-5 h-5 rounded-full bg-blue-500 border-2 border-gray-300 shadow-sm" title="Azul"></span>
+                <span class="text-xs text-gray-500 ml-1">Blanco · Gris · Azul</span>
+              </div>
+
+              <div class="border-t pt-3">
+                <h3 class="text-sm font-bold text-gray-700 mb-2">Especificaciones clave:</h3>
+                <ul class="space-y-1.5 text-sm text-[#0D274D]">
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Cable UTP Cat 6 — 4 pares trenzados, 23 AWG (cobre sólido)</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Chaqueta <strong>CMR</strong> — Riser, retardante de llama (NEC Art. 800 / NFPA 70)</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Supera <strong>TIA/EIA-568-B.2-1</strong> e <strong>ISO/IEC 11801 Clase E</strong></span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Soporta <strong>Gigabit Ethernet</strong> (1000BASE-T), 100BASE-TX, ATM 155 Mbps</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>305 m (1000 ft) en reel-in-box — sin empalmes longitudinales</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Velocidad de propagación: 70% | Tensión: 300 VAC/VDC</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle text-[8px] mt-1.5 flex-shrink-0 text-blue-500"></i>
+                    <span>Temp. operación: –20°C a 60°C | Almacenamiento: –20°C a 80°C</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mt-4 pt-3 border-t">
+                <h3 class="text-sm font-bold text-gray-700 mb-2">Download:</h3>
+                <a href="https://www.ds3comunicaciones.com/AMP/6-1427200-X_.pdf" target="_blank"
+                  class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 border border-gray-200 rounded-lg px-4 py-2 hover:bg-gray-50 transition-colors text-sm">
+                  <i class="fas fa-file-pdf text-red-500 text-base"></i>
+                  Ficha técnica (PDF)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- tabs -->
+          <div class="mt-8">
+            <div class="flex border-b mb-4">
+              <button id="product-tab"
+                class="px-5 py-2.5 text-sm font-semibold border-b-2 border-blue-600 text-blue-600 transition-colors focus:outline-none">
+                Producto
+              </button>
+              <button id="images-tab"
+                class="px-5 py-2.5 text-sm font-semibold border-b-2 border-transparent text-gray-500 hover:text-gray-700 transition-colors focus:outline-none">
+                Imágenes
+              </button>
+            </div>
+
+            <div id="panel-product" class="space-y-3">
+
+              <!-- Especificaciones Técnicas -->
+              <details open class="group border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                <summary class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors list-none">
+                  <h3 class="font-semibold text-gray-800 flex items-center gap-2 text-sm">
+                    <svg class="chevron w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                    Especificaciones Técnicas
+                  </h3>
+                  <span class="text-blue-600 text-xs font-medium">Ver detalles</span>
+                </summary>
+                <div class="p-4 bg-white grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Categoría:</span> Cat 6 UTP, 4 pares trenzados</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Calibre:</span> 23 AWG, conductor sólido de cobre</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Chaqueta:</span> CMR — Riser, PVC retardante de llama</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Longitud:</span> 305 m (1000 ft) — reel-in-box</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Tensión máx.:</span> 300 VAC / VDC</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Velocidad prop.:</span> 70% (nominal)</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Temp. operación:</span> –20°C a 60°C</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Temp. almacenamiento:</span> –20°C a 80°C</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Colores:</span> Blanco, Gris, Azul</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    <p class="text-gray-700"><span class="font-medium">Número de parte:</span> 6-1427200-4</p>
+                  </div>
+                </div>
+              </details>
+
+              <!-- Aplicaciones Soportadas -->
+              <details class="group border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                <summary class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors list-none">
+                  <h3 class="font-semibold text-gray-800 flex items-center gap-2 text-sm">
+                    <svg class="chevron w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                    Aplicaciones Soportadas
+                  </h3>
+                  <span class="text-blue-600 text-xs font-medium">Ver detalles</span>
+                </summary>
+                <div class="p-4 bg-white space-y-2.5 text-sm">
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Gigabit Ethernet:</span> 1000BASE-T (IEEE 802.3ab)</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Fast Ethernet:</span> 100BASE-TX (IEEE 802.3u)</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">ATM:</span> 155 Mbps</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Token Ring:</span> 4 / 16 Mbps</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Voz y Video:</span> VoIP, video analógico / digital, CCTV IP</p></div>
+                </div>
+              </details>
+
+              <!-- Cumplimiento de Normas -->
+              <details class="group border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                <summary class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors list-none">
+                  <h3 class="font-semibold text-gray-800 flex items-center gap-2 text-sm">
+                    <svg class="chevron w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                    Cumplimiento de Normas
+                  </h3>
+                  <span class="text-blue-600 text-xs font-medium">Ver detalles</span>
+                </summary>
+                <div class="p-4 bg-white space-y-2.5 text-sm">
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700">Supera <span class="font-medium">TIA/EIA-568-B.2-1</span> (Categoría 6)</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700">Supera <span class="font-medium">ISO/IEC 11801 Clase E</span></p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700">Clasificación <span class="font-medium">CMR</span> — NEC Artículo 800 / NFPA 70</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700">Sin empalmes longitudinales en todo el rollo de 1000 ft</p></div>
+                </div>
+              </details>
+
+              <!-- Certificaciones y Ambiente -->
+              <details class="group border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                <summary class="flex items-center justify-between p-4 bg-gray-50 hover:bg-gray-100 cursor-pointer transition-colors list-none">
+                  <h3 class="font-semibold text-gray-800 flex items-center gap-2 text-sm">
+                    <svg class="chevron w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                    Certificaciones y Ambiente
+                  </h3>
+                  <span class="text-blue-600 text-xs font-medium">Ver detalles</span>
+                </summary>
+                <div class="p-4 bg-white grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Certificaciones:</span> UL Listed, CMR (NEC Art. 800)</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Temp. operación:</span> –20°C a 60°C</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Temp. almacenamiento:</span> –20°C a 80°C</p></div>
+                  <div class="flex items-start gap-2"><svg class="w-4 h-4 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><p class="text-gray-700"><span class="font-medium">Marca:</span> TE Connectivity / AMP NetConnect</p></div>
+                </div>
+              </details>
+
+            </div>
+
+            <!-- tab: images -->
+            <div id="panel-images" class="hidden">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-gray-50 border border-gray-200 rounded-xl overflow-hidden">
+                  <img src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg"
+                    alt="Cable AMP Cat 6 CMR 6-1427200-4"
+                    class="w-full h-56 sm:h-64 object-contain p-4 cursor-zoom-in hover:opacity-90 transition"
+                    onclick="viewImage(this.src)" />
+                  <p class="text-center text-xs text-gray-500 pb-3">Vista del cable</p>
+                </div>
+                <div class="bg-gray-50 border border-gray-200 rounded-xl overflow-hidden">
+                  <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg"
+                    alt="Caja AMP 1000ft"
+                    class="w-full h-56 sm:h-64 object-contain p-4 cursor-zoom-in hover:opacity-90 transition"
+                    onclick="viewImage(this.src)" />
+                  <p class="text-center text-xs text-gray-500 pb-3">Presentación caja 1000 ft</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- sidebar: price lists -->
+      <aside class="hidden lg:flex flex-col bg-white p-3 w-44 xl:w-52 flex-shrink-0 border-l h-[calc(100vh-120px)] sticky top-[120px] overflow-y-auto scrollbar-hide">
+        <h3 class="text-sm font-bold text-gray-800 mb-3 pb-2 border-b">Listas de Precios</h3>
+        <ul class="space-y-0.5">
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/AMP/precios_amp.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista AMP</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/amphenol/precios_amphenol.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Amphenol</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/andrew/precios_andrew.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Andrew</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/apc/precios_apc.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista APC</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/cisco/precios_cisco.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista CISCO</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/dlink/precios_dlink.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista D-Link</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/dixon/precios_dixon.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Dixon</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/FibreFab/precios_fibrefab.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista FibreFab</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/mikrotik/precios_mikrotik.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Mikrotik</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/panduit/precios_panduit.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Panduit</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/siemon/precios_siemon.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Siemon</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/Teldor/precios_teldor.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Teldor</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/trendnet/precios_trendnet.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista TRENDnet</a></li>
+          <li class="hover:bg-blue-50 rounded transition-colors"><a href="https://www.ds3comunicaciones.com/ubiquiti/precios_ubiquiti.html" target="_blank" class="block px-2 py-1.5 text-xs text-blue-600 hover:underline font-medium">Lista Ubiquiti</a></li>
+        </ul>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- also available -->
+  <section class="py-8 sm:py-12 bg-gray-50 border-t mt-4">
+    <div class="max-w-6xl mx-auto px-4">
+
+      <div class="text-center mb-6 sm:mb-8">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-white bg-[#049FD9] py-3 px-6 rounded-xl shadow-md inline-block">
+          También Disponible: Cables AMP Cat 6 y Cat 6A
+        </h2>
+      </div>
+
+      <div class="mb-6">
+        <h3 class="text-base font-bold text-gray-700 mb-4 flex items-center gap-2 border-b pb-2">
+          <i class="fas fa-ethernet text-blue-500"></i> Categoría 6
+        </h3>
+
+        <div class="flex gap-4 overflow-x-auto pb-3 scrollbar-hide sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:overflow-visible">
+
+          <!-- Cat 6 CMR (actual) -->
+          <a href="https://www.ds3comunicaciones.com/AMP/6-1427200-4.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border-2 border-blue-500 flex-shrink-0 w-44 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="mb-2"><span class="text-[10px] bg-blue-100 text-blue-700 font-bold px-2 py-0.5 rounded-full">Modelo actual</span></div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/6-1427200-4-1.jpg"
+                  alt="6-1427200-4" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">6-1427200-4</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6 UTP CMR 23AWG</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 187.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://www.ds3comunicaciones.com/AMP/1859345-2.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 hover:border-blue-400 flex-shrink-0 w-44 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="mb-2 h-4"></div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg"
+                  alt="1859345-2" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">1859345-2</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6 UTP LSZH 23AWG</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 179.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://www.ds3comunicaciones.com/AMP/1427254-4.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 hover:border-blue-400 flex-shrink-0 w-44 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="mb-2 h-4"></div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/1427254-4-1.jpg"
+                  alt="1427254-4" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">1427254-4</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6 UTP CM 23AWG</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 139.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://www.ds3comunicaciones.com/AMP/219585-2.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 hover:border-blue-400 flex-shrink-0 w-44 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="mb-2 h-4"></div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/219585-2_front.jpg"
+                  alt="219585-2" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">219585-2</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6 UTP 23AWG LSZH</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 159.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-base font-bold text-gray-700 mb-4 flex items-center gap-2 border-b pb-2">
+          <i class="fas fa-network-wired text-blue-500"></i> Categoría 6A
+        </h3>
+
+        <div class="flex gap-4 overflow-x-auto pb-3 scrollbar-hide sm:grid sm:grid-cols-2 sm:overflow-visible">
+          <a href="https://www.ds3comunicaciones.com/AMP/1859218-2.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 hover:border-blue-400 flex-shrink-0 w-48 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="flex justify-end mb-2">
+                <span class="text-[10px] bg-purple-100 text-purple-700 font-bold px-2 py-0.5 rounded-full">Cat 6A</span>
+              </div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/1859218-2.jpg"
+                  alt="1859218-2" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">1859218-2</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6A Apantallado Chaqueta LSZH</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 229.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://www.ds3comunicaciones.com/AMP/1859381-2.html"
+            class="group bg-white rounded-xl shadow-md overflow-hidden border border-gray-200 hover:border-blue-400 flex-shrink-0 w-48 sm:w-auto hover:shadow-lg transition-all duration-300">
+            <div class="p-4 flex flex-col h-full">
+              <div class="flex justify-end mb-2">
+                <span class="text-[10px] bg-purple-100 text-purple-700 font-bold px-2 py-0.5 rounded-full">Cat 6A</span>
+              </div>
+              <div class="flex items-center justify-center h-28 mb-3">
+                <img src="https://www.ds3comunicaciones.com/AMP/images/Caja.jpg"
+                  alt="1859381-2" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="border-t pt-3 flex-1 flex flex-col">
+                <p class="text-xs font-bold text-gray-800 text-center">1859381-2</p>
+                <p class="text-xs text-gray-500 mt-1 text-center leading-tight">Cat 6A Chaqueta LSZH IEC-60332-3</p>
+                <p class="text-sm font-bold text-blue-700 text-center mt-1">U$ 259.00</p>
+                <div class="mt-auto pt-2 text-center text-xs text-blue-600 font-semibold">Ver Producto →</div>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- footer -->
+<footer class="bg-gray-100 py-8 px-4 sm:px-6 lg:px-8 w-full">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+
+      <div class="space-y-4 flex flex-col items-center">
+        <img src="http://www.ds3comunicaciones.com/mikrotik/images/Logo1.jpg"
+          alt="DS3 Comunicaciones" class="w-32 h-auto" />
+        <div class="space-y-2">
+          <h3 class="text-lg font-bold text-gray-800">Redes Sociales</h3>
+          <div class="flex justify-center space-x-4">
+            <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">
+              <i class="fab fa-facebook-f text-xl"></i>
+            </a>
+            <a href="https://wa.me/994428965?text=Hola necesito información sobre el cable AMP 6-1427200-4"
+              target="_blank" class="text-gray-600 hover:text-green-600 transition-colors">
+              <i class="fab fa-whatsapp text-xl"></i>
+            </a>
+          </div>
+        </div>
+        <div class="space-y-1">
+          <h3 class="text-lg font-bold text-gray-800">Correo</h3>
+          <a href="mailto:netperu100@hotmail.com"
+            class="flex items-center justify-center text-gray-600 hover:text-blue-600 transition-colors">
+            <i class="fas fa-envelope mr-2"></i>
+            netperu100@hotmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gray-800">Soluciones</h3>
+        <ul class="space-y-2">
+          <li><a href="https://www.ds3comunicaciones.com/AMP/index.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Cables AMP</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/cisco/catalys_9200l.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Switch Cisco Catalyst</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/ubiquiti/index.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Ubiquiti</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/mikrotik/index.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">MikroTik</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/panduit/index.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Panduit</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gray-800">Soporte</h3>
+        <ul class="space-y-2">
+          <li><a href="https://www.ds3comunicaciones.com/soporte.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Soporte Técnico</a></li>
+          <li><a href="https://ds3comunicaciones.com/us.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Acerca de Nosotros</a></li>
+          <li><a href="https://www.ds3comunicaciones.com/AMP/precios_amp.html" target="_blank" class="text-gray-600 hover:text-blue-600 hover:underline transition-colors">Lista de Precios AMP</a></li>
+        </ul>
+      </div>
+
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gray-800">Contacto</h3>
+        <div class="space-y-3">
+          <a href="https://wa.me/994428965?text=Hola necesito información" target="_blank"
+            class="flex items-center justify-center text-gray-600 hover:text-green-600 transition-colors">
+            <i class="fas fa-phone-alt mr-2"></i>
+            <span>994 428 965</span>
+          </a>
+          <a href="https://wa.me/996533223?text=Hola necesito información" target="_blank"
+            class="flex items-center justify-center text-gray-600 hover:text-green-600 transition-colors">
+            <i class="fas fa-phone-alt mr-2"></i>
+            <span>996 533 223</span>
+          </a>
+        </div>
+        <div class="pt-2">
+          <h3 class="text-lg font-bold text-gray-800 mb-2">Horario de Atención</h3>
+          <p class="text-gray-600">Lunes a Viernes: 9:00 - 18:00</p>
+          <p class="text-gray-600">Sábados: 9:00 - 13:00</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-gray-200 mt-8 pt-6 text-center text-gray-500">
+      <p>&copy; 2024 DS3 Comunicaciones. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- whatsapp float -->
+<a id="wa-float"
+  href="https://wa.me/994428965?text=Hola, necesito información sobre el cable AMP 6-1427200-4"
+  target="_blank"
+  class="fixed bottom-5 right-5 z-40 bg-green-500 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors lg:hidden">
+  <i class="fab fa-whatsapp text-2xl"></i>
+</a>
+
+<!-- modal: image -->
+<div id="image-modal"
+  class="fixed hidden inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4"
+  onclick="closeModal()">
+  <button class="absolute top-4 right-4 text-white text-4xl leading-none hover:text-gray-300">&times;</button>
+  <img id="modal-image" class="max-w-full max-h-[90vh] object-contain rounded" src="" alt="Imagen ampliada"
+    onclick="event.stopPropagation()" />
+</div>
+
+<!-- scripts -->
+<script>
+  // ---- Menú hamburguesa ----
+  const mobileMenuBtn = document.getElementById('mobile-menu-button');
+  const closeMenuBtn  = document.getElementById('close-menu');
+  const mobileMenu    = document.getElementById('mobile-menu');
+  const menuOverlay   = document.getElementById('menu-overlay');
+
+  function openMenu() {
+    mobileMenu.style.transform = 'translateX(0)';
+    menuOverlay.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    mobileMenu.style.transform = 'translateX(-100%)';
+    menuOverlay.classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+  if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMenu);
+  if (closeMenuBtn)  closeMenuBtn.addEventListener('click', closeMenu);
+  if (menuOverlay)   menuOverlay.addEventListener('click', closeMenu);
+
+  // ---- Modal de búsqueda ----
+  const searchModal     = document.getElementById('search-modal');
+  const searchBtn       = document.getElementById('search-button');
+  const mobileSearchBtn = document.getElementById('mobile-search-button');
+  const closeSearchBtn  = document.getElementById('close-search');
+
+  function openSearch()  { if (searchModal) { searchModal.classList.remove('hidden'); searchModal.classList.add('flex'); document.body.style.overflow = 'hidden'; } }
+  function closeSearch() { if (searchModal) { searchModal.classList.add('hidden');    searchModal.classList.remove('flex'); document.body.style.overflow = ''; } }
+
+  if (searchBtn)       searchBtn.addEventListener('click', openSearch);
+  if (mobileSearchBtn) mobileSearchBtn.addEventListener('click', openSearch);
+  if (closeSearchBtn)  closeSearchBtn.addEventListener('click', closeSearch);
+  if (searchModal)     searchModal.addEventListener('click', function(e) { if (e.target === searchModal) closeSearch(); });
+
+  // ---- Cambiar imagen principal ----
+  function swapImage(btn, src) {
+    const main = document.getElementById('img_main');
+    main.style.opacity = '0';
+    setTimeout(() => { main.src = src; main.style.opacity = '1'; }, 150);
+    document.querySelectorAll('.thumb-btn').forEach(b => {
+      b.classList.remove('border-blue-500', 'border-2');
+      b.classList.add('border', 'border-gray-200');
+    });
+    btn.classList.add('border-blue-500', 'border-2');
+    btn.classList.remove('border', 'border-gray-200');
+  }
+
+  // ---- Modal imagen ampliada ----
+  function viewImage(src) {
+    document.getElementById('modal-image').src = src;
+    document.getElementById('image-modal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('image-modal').classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeSearch(); } });
+
+  // ---- Pestañas Producto / Imágenes ----
+  const productTab  = document.getElementById('product-tab');
+  const imagesTab   = document.getElementById('images-tab');
+  const panelProduct = document.getElementById('panel-product');
+  const panelImages  = document.getElementById('panel-images');
+
+  productTab.addEventListener('click', () => {
+    panelProduct.classList.remove('hidden');
+    panelImages.classList.add('hidden');
+    productTab.classList.add('border-blue-600', 'text-blue-600');
+    productTab.classList.remove('border-transparent', 'text-gray-500');
+    imagesTab.classList.add('border-transparent', 'text-gray-500');
+    imagesTab.classList.remove('border-blue-600', 'text-blue-600');
+  });
+
+  imagesTab.addEventListener('click', () => {
+    panelImages.classList.remove('hidden');
+    panelProduct.classList.add('hidden');
+    imagesTab.classList.add('border-blue-600', 'text-blue-600');
+    imagesTab.classList.remove('border-transparent', 'text-gray-500');
+    productTab.classList.add('border-transparent', 'text-gray-500');
+    productTab.classList.remove('border-blue-600', 'text-blue-600');
+  });
+</script>
+
+</body>
+</html>
